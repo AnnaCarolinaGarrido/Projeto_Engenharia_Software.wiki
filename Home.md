@@ -1,1 +1,18 @@
-## Projeto de Engenharia de Software
+
+## 1         Objetivo
+Este documento descreve a situação atual do negócio e apresenta a visão geral do escopo do software FIND-ME. Uma plataforma digital de achados e perdidos que conecta quem perdeu um objeto com quem o encontrou, permitindo ao Finder cobrar uma taxa de recompensa de até 7% do valor estimado do item.  
+
+### 1.1        Necessidade de Negócio
+Objetos pessoais são perdidos diariamente em locais públicos, transporte coletivo, estabelecimentos comerciais e eventos. A ausência de um canal centralizado, eficiente e confiável para reunir quem perdeu e quem encontrou resulta em: 
+* Perda definitiva de itens com valor sentimental ou econômico; 
+* Processos informais, sem rastreabilidade ou segurança; 
+* Falta de incentivo para quem encontra um objeto devolvê-lo ao dono; 
+* Ausência de verificação da identidade do dono legítimo antes da devolução. 
+O FIND-ME resolve essas lacunas ao oferecer uma plataforma com cadastro de objetos encontrados, busca por características e localização, verificação de propriedade via quiz conduzido pela Secretaria, e mecanismo de recompensa regulado (até 7% do valor do item).
+
+
+### 1.2        Visão atual do Negócio (As Is)
+1. A pessoa perde o objeto e percebe a perda
+1. Busca manualmente em grupos de redes sociais, achados e perdidos de estabelecimentos ou boletins de ocorrência.
+1. Quem encontra o objeto o entrega diretamente a uma secretaria/recepção ou publica em redes sociais, sem padronização.
+1. A devolução, quando ocorre, depende de confiança mútua e sorte, sem rastreamento ou incentivo financeiro estruturado.
