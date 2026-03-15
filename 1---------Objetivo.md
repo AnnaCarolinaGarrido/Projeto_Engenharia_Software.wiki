@@ -1,5 +1,3 @@
-
-## 1         Objetivo
 Este documento descreve a situação atual do negócio e apresenta a visão geral do escopo do software FIND-ME. Uma plataforma digital de achados e perdidos que conecta quem perdeu um objeto com quem o encontrou, permitindo ao Finder cobrar uma taxa de recompensa de até 7% do valor estimado do item.  
 
 ### 1.1        Necessidade de Negócio
