@@ -6,7 +6,7 @@
 
 ## 📌 Sumário
 
-### [1 Objetivo](#1-objetivo)
+### [1 Objetivo](#1---------Objetivo)
 * [📖 Visão Geral](#-visão-geral)
 * [1.1 Necessidade de Negócio](#11-necessidade-de-negócio)
 * [1.2 Visão atual do Negócio (As Is)](#12-visão-atual-do-negócio-as-is)
