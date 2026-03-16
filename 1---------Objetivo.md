@@ -1,4 +1,4 @@
-# 🔍 Find-Me | Achados e Perdidos
+🔍 Find-Me | Achados e Perdidos
 
 | 🏫 Instituição | 📍 Unidade | 📊 Estágio do Projeto |
 | :--- | :--- | :--- |
