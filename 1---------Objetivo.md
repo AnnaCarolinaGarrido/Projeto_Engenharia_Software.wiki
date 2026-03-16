@@ -1,6 +1,8 @@
-O **Find-Me** é um software criado com o intuito de promover um **ambiente seguro, acessível e organizado para a localização rápida de itens perdidos**. Seu objetivo principal é conectar proprietários às pessoas que encontraram seus objetos. 
+O **Find-Me** é um software criado com o intuito de **promover um ambiente seguro, acessível e organizado para a localização rápida de itens perdidos** dentro da Universidade Presbiteriana Mackenzie. Seu objetivo principal é conectar proprietários às pessoas que encontraram seus pertences em qualquer área dentro do campus.
 
-Funcionando como um sistema de "achados e perdidos" virtual, a plataforma oferece uma solução para um problema cotidiano: a perda de pertences. Além disso, a ferramenta aumenta consideravelmente as chances de recuperação ao prever uma recompensa de até 7% do valor estimado do item para o finder. 
+Funcionando como um sistema de "achados e perdidos" virtual, a plataforma oferece uma solução para um problema cotidiano, tornando-se um meio centralizado para a divulgação de objetos encontrados. Além disso, a ferramenta aumenta consideravelmente as chances de recuperação ao prever uma recompensa de até 7% do valor estimado do item para o finder.
+
+É importante ressaltar que a plataforma será utilizada como principal auxiliar das Secretarias dos diversos cursos ministrados na unidade Higienópolis, onde os itens encontrados ficarão armazenados com segurança até a retirada pelo seu dono correspondente.
 
 ## 1.1        Necessidade de Negócio
 Objetos pessoais são perdidos diariamente em locais públicos, transporte coletivo, estabelecimentos comerciais e eventos. A ausência de um canal centralizado, eficiente e confiável para reunir quem perdeu e quem encontrou resulta em: 
