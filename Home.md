@@ -4,13 +4,13 @@
 | :--- | :--- | :--- |
 | Mackenzie | Higienópolis | **Análise de Requisitos** |
 
-* [📍 Sumário](#-sumário)
+## 📌 Sumário
 
 ### [1 Objetivo](#1-objetivo)
 * [📖 Visão Geral](#-visão-geral)
 * [1.1 Necessidade de Negócio](#11-necessidade-de-negócio)
 * [1.2 Visão atual do Negócio (As Is)](#12-visão-atual-do-negócio-as-is)
-    * [📊 Fluxo de Processo Atual (BPMN)](#-fluxo-de-processo-atual-bpmn)
+* [📊 Fluxo de Processo Atual (BPMN)](#-fluxo-de-processo-atual-bpmn)
 
 ### [2 Contexto de Negócio e Processos](#2-contexto-de-negócio-e-processos)
 * [2.1 Modelo de Negócio Proposto (To Be)](#21-modelo-de-negócio-proposto-to-be)
