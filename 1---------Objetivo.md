@@ -1,4 +1,4 @@
-Este documento descreve a situação atual do negócio e apresenta a visão geral do escopo do software FIND-ME. Uma plataforma digital de achados e perdidos que conecta quem perdeu um objeto com quem o encontrou, permitindo ao Finder cobrar uma taxa de recompensa de até 7% do valor estimado do item.  
+O Find-Me é um software criado com o intuito de promover um ambiente seguro, acessível e organizado para a localização rápida de itens perdidos. Seu objetivo principal é conectar proprietários às pessoas que encontraram seus objetos. Funcionando como um sistema de 'achados e perdidos' virtual, a plataforma oferece uma solução para um problema cotidiano: a perda de pertences. Além disso, a ferramenta aumenta consideravelmente as chances de recuperação ao prever uma recompensa de até 7% do valor estimado do item para o finder. 
 
 ## 1.1        Necessidade de Negócio
 Objetos pessoais são perdidos diariamente em locais públicos, transporte coletivo, estabelecimentos comerciais e eventos. A ausência de um canal centralizado, eficiente e confiável para reunir quem perdeu e quem encontrou resulta em: 
