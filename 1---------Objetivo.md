@@ -1,9 +1,3 @@
-🔍 Find-Me | Achados e Perdidos
-
-| 🏫 Instituição | 📍 Unidade | 📊 Estágio do Projeto |
-| :--- | :--- | :--- |
-| Mackenzie | Higienópolis | **Análise de Requisitos** |
-
 ### 📖 Visão Geral
 O **Find-Me** é um software criado com o intuito de **promover um ambiente seguro, acessível e organizado para a localização rápida de itens perdidos** dentro da Universidade Presbiteriana Mackenzie. Seu objetivo principal é conectar proprietários às pessoas que encontraram seus pertences em qualquer área dentro do campus.
 
