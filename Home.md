@@ -9,8 +9,8 @@
 ### [1 Objetivo](1---------Objetivo)
 * [📖 Visão Geral](1---------Objetivo#-visão-geral)
 * [1.1 Necessidade de Negócio](1---------Objetivo#11-necessidade-de-negócio)
-* [1.2 Visão atual do Negócio (As Is)](#12-visão-atual-do-negócio-as-is)
-* [📊 Fluxo de Processo Atual (BPMN)](#-fluxo-de-processo-atual-bpmn)
+* [1.2 Visão atual do Negócio (As Is)](1---------Objetivo#12-visão-atual-do-negócio-as-is)
+* [📊 Fluxo de Processo Atual (BPMN)](1---------Objetivo#-fluxo-de-processo-atual-bpmn)
 
 ### [2 Contexto de Negócio e Processos](#2-contexto-de-negócio-e-processos)
 * [2.1 Modelo de Negócio Proposto (To Be)](#21-modelo-de-negócio-proposto-to-be)
