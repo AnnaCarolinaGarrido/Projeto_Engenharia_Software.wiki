@@ -30,5 +30,7 @@ O FIND-ME resolve essas lacunas ao oferecer uma plataforma com cadastro de objet
 1. Quem encontra o objeto o entrega diretamente a uma secretaria/recepção ou publica em grupos, sem padronização;
 1. A devolução, quando ocorre, depende de confiança mútua e sorte, sem rastreamento ou incentivo financeiro estruturado.
 
-Diagrama:
-![AsIs](https://github.com/user-attachments/assets/53abeb86-c097-4bca-ae67-e7de1ab0eecf)
+### 📊 Fluxo de Processo Atual (BPMN)
+O diagrama abaixo ilustra a jornada fragmentada e manual pela qual o proprietário e o *finder* passam atualmente, evidenciando os pontos de fricção e a baixa eficiência do modelo não centralizado.
+
+![Fluxo As-Is](https://github.com/user-attachments/assets/53abeb86-c097-4bca-ae67-e7de1ab0eecf)
