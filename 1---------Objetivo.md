@@ -29,4 +29,6 @@ O FIND-ME resolve essas lacunas ao oferecer uma plataforma com cadastro de objet
 1. Inicia busca voluntária em grupos da classe, pergunta para funcionários do campus e consulta em diversos achados e perdidos nas secretarias de cada unidade do campus;
 1. Quem encontra o objeto o entrega diretamente a uma secretaria/recepção ou publica em grupos, sem padronização;
 1. A devolução, quando ocorre, depende de confiança mútua e sorte, sem rastreamento ou incentivo financeiro estruturado.
+
+Diagrama:
 ![AsIs](https://github.com/user-attachments/assets/53abeb86-c097-4bca-ae67-e7de1ab0eecf)
