@@ -19,12 +19,13 @@ Objetos pessoais são perdidos diariamente em locais públicos, transporte colet
 * Processos informais, sem rastreabilidade ou segurança; 
 * Falta de incentivo para quem encontra um objeto devolvê-lo ao dono; 
 * Ausência de verificação da identidade do dono legítimo antes da devolução. 
+* Baixa divulgação do item achado e sua localização 
 
 O FIND-ME resolve essas lacunas ao oferecer uma plataforma com cadastro de objetos encontrados, busca por características e localização, verificação de propriedade via quiz conduzido pela Secretaria, e mecanismo de recompensa regulado (até 7% do valor do item).
 
 
 ## 1.2        Visão atual do Negócio (As Is)
-1. A pessoa perde o objeto e percebe a perda
-1. Busca manualmente em grupos de redes sociais, achados e perdidos de estabelecimentos ou boletins de ocorrência.
-1. Quem encontra o objeto o entrega diretamente a uma secretaria/recepção ou publica em redes sociais, sem padronização.
+1. A pessoa perde o objeto e percebe a perda;
+1. Inicia busca voluntária em grupos da classe, pergunta para funcionários do campus e consulta em diversos achados e perdidos nas secretarias de cada unidade do campus;
+1. Quem encontra o objeto o entrega diretamente a uma secretaria/recepção ou publica em grupos, sem padronização;
 1. A devolução, quando ocorre, depende de confiança mútua e sorte, sem rastreamento ou incentivo financeiro estruturado.
