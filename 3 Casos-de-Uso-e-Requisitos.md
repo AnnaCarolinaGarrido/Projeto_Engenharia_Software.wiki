@@ -22,6 +22,9 @@
 | **Fluxo Alternativo** | **[FA1] – Objeto não cadastrado previamente** <br> 1. O sistema não localiza o registro do objeto <br> 2. A Secretaria acessa a funcionalidade "Cadastrar Achado" <br> 3. A Secretaria informa os dados do objeto (tipo, descrição, cor, local e foto) <br> 4. O sistema valida e cria o registro do objeto <br> 5. O sistema registra as informações de custódia e define o status como **EM_CUSTÓDIA** |
 | **Pós-condições** | - O objeto está registrado no sistema <br> - O objeto está associado a um ponto de guarda <br> - As informações de armazenamento foram registradas <br> - O status do objeto é **EM_CUSTÓDIA** |
 
+> ⚠️ **Observação**  
+> O fluxo de cadastro de objeto encontrado não faz parte do fluxo básico do caso de uso *Registrar Custódia*, sendo executado apenas no fluxo alternativo [FA1], quando o objeto ainda não possui registro prévio no sistema.
+
 ## 3.3 Diagrama de Estados 
 ## 3.4 Protótipo
 ## 3.5 Requisitos Funcionais
