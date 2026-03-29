@@ -72,7 +72,8 @@
 ![Prototipo_Dono_p2](https://github.com/user-attachments/assets/d882f67f-64fa-4f1c-af8b-d98e80f7b0bd)
 
 🏢 Fluxo da Secretaria
-(imagem)
+![Prototipo_Secretaria_p1](https://github.com/user-attachments/assets/82c600b7-e594-4233-a1c8-5841cf16e81b)
+![Prototipo_Secretaria_p2](https://github.com/user-attachments/assets/ff766fa0-459b-4408-97e4-a556cd105de9)
 
 ## 📌 3.5 Requisitos Funcionais
 
