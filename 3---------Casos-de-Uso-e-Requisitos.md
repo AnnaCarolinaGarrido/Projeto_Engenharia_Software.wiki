@@ -63,6 +63,17 @@
 
 ## 3.4 Protótipo
 
+📦 Fluxo do Finder
+![Prototipo_Finder](https://github.com/user-attachments/assets/80fc1c85-eb7b-428c-8ac6-449fff6f2ccf)
+
+🔍 Fluxo do Dono
+(imagem ou parte)
+![Prototipo_Dono_p1](https://github.com/user-attachments/assets/44330b34-ba47-42db-b0af-2f17690273e2)
+![Prototipo_Dono_p2](https://github.com/user-attachments/assets/d882f67f-64fa-4f1c-af8b-d98e80f7b0bd)
+
+🏢 Fluxo da Secretaria
+(imagem)
+
 ## 📌 3.5 Requisitos Funcionais
 
 | ID | Descrição |
