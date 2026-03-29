@@ -75,6 +75,8 @@
 ![Prototipo_Secretaria_p1](https://github.com/user-attachments/assets/82c600b7-e594-4233-a1c8-5841cf16e81b)
 ![Prototipo_Secretaria_p2](https://github.com/user-attachments/assets/ff766fa0-459b-4408-97e4-a556cd105de9)
 
+🔗 Link do Fluxo Completo (Miro): https://miro.com/app/board/uXjVGyAFXNs=/?share_link_id=420912659468
+
 ## 📌 3.5 Requisitos Funcionais
 
 | ID | Descrição |
