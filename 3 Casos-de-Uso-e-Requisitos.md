@@ -25,8 +25,6 @@
 > ⚠️ **Observação**  
 > O fluxo de cadastro de objeto encontrado não faz parte do fluxo básico do caso de uso *Registrar Custódia*, sendo executado apenas no fluxo alternativo [FA1], quando o objeto ainda não possui registro prévio no sistema.
 
-## 📌 Histórias de Usuário
-
 🧾 US1 – Buscar Objeto Perdido
 
 **Eu**, como Dono de um objeto perdido  
@@ -42,8 +40,6 @@
   - local encontrado  
   - data do registro  
 - for possível visualizar os detalhes de um item, contendo todas as informações cadastradas e sua localização atual (caso já tenha sido coletado)  
-
-
 
 🧾 US2 – Comprovar Titularidade
 
