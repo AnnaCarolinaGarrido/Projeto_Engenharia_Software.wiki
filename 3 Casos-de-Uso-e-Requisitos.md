@@ -59,6 +59,33 @@
 > O caso de uso *"Completar quiz"* foi modelado como uma extensão e não possui uma história de usuário independente, pois não representa valor isolado ao usuário, sendo apenas uma variação do processo de comprovação de titularidade.
 
 ## 3.3 Diagrama de Estados 
+
 ## 3.4 Protótipo
-## 3.5 Requisitos Funcionais
-## 3.6 Requisitos Não Funcionais
+
+## 📌 3.5 Requisitos Funcionais
+
+| ID | Descrição |
+|----|----------|
+| **RF01** | O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Secretaria. O usuário padrão pode atuar como Finder ou Dono. |
+| **RF02** | O Finder deve poder cadastrar um objeto encontrado com: tipo, marca, cor, local (GPS ou endereço), detalhes adicionais e foto. <br> O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários. |
+| **RF03** | O sistema deve permitir a visualização dos objetos cadastrados na plataforma. |
+| **RF04** | Os usuários devem poder buscar objetos por palavras-chave, categoria, data e localização. |
+| **RF05** | O sistema deve ser capaz de localizar o Ponto de Guarda (Secretaria) mais próximo disponível e retornar essa informação ao Finder após o cadastro. |
+| **RF06** | A Secretaria deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia). |
+| **RF07** | O Dono deve ser capaz de comprovar sua titularidade por meio de quiz ou envio de informações adicionais. |
+| **RF08** | O sistema deve aplicar o quiz com base nas informações previamente cadastradas do objeto. |
+| **RF09** | O sistema deve gerar uma senha única e intransferível após validação bem-sucedida, válida por até 72 horas. |
+| **RF10** | O sistema deve permitir a retirada de um item com status reservado da plataforma até a expiração da senha. |
+| **RF11** | A Secretaria deve ser capaz de validar a senha apresentada pelo Dono para liberar o item. |
+| **RF12** | O sistema deve manter histórico de objetos perdidos, encontrados e devolvidos por usuário. |
+| **RF13** | O sistema deve sinalizar objetos não reclamados após 90 dias para a Secretaria e retirá-los da plataforma. |
+
+## ⚙️ 3.6 Requisitos Não Funcionais
+
+| ID | Descrição | Classificação |
+|----|----------|--------------|
+| **RNF01** | O sistema deve responder às buscas em até 2 segundos para consultas simples. | Desempenho |
+| **RNF02** | A plataforma deve estar disponível 99,5% do tempo, exceto em janelas de manutenção programadas. | Disponibilidade |
+| **RNF03** | As senhas e tokens de retirada devem expirar em até 72 horas. | Segurança |
+| **RNF04** | O sistema deve ser desenvolvido utilizando arquitetura de microsserviços para permitir escalabilidade horizontal. | Arquitetura |
+| **RNF05** | O sistema deve garantir autenticação e autorização de usuários. | Segurança |
