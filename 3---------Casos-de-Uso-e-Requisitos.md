@@ -1,3 +1,11 @@
+---
+Personas
+Finder: quem encontrou o objeto perdido
+Dono: quem perdeu o objeto
+Ponto de guarda/Secretaria: Responsável por armazenar o item até a retirada
+
+---
+
 ## 3.1 Diagrama de Casos de Uso
 ![Diagrama_CasodeUso](https://github.com/user-attachments/assets/16e000c9-df9d-48b4-af23-f2e0322f5edd)
 
