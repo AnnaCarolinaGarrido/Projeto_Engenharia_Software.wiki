@@ -1,8 +1,8 @@
 ---
 👤 Personas
-* Finder: quem encontrou o objeto perdido
-* Dono: quem perdeu o objeto
-* Ponto de guarda/Secretaria: Responsável por armazenar o item até a retirada
+* **Finder**: quem encontrou o objeto perdido
+* **Dono**: quem perdeu o objeto
+* **Ponto de guarda/Secretaria**: Responsável por armazenar o item até a retirada
 
 ---
 
