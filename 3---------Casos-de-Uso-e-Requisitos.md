@@ -171,6 +171,8 @@ Diagrama de Estados do **Objeto Perdido**:
 
 ### 🗺️ Mapeamento: Casos de Uso x Requisitos Não Funcionais
 
+### 🔗 Mapeamento: Casos de Uso x Requisitos Não Funcionais
+
 | Caso de Uso | ID RNF | Descrição do Requisito Não Funcional |
 | :--- | :--- | :--- |
 | **Todos (UC1, UC2, UC3, UC4 e UC5)** | **RNF02** | A plataforma deve estar disponível 99,5% do tempo, exceto em janelas de manutenção programadas. |
@@ -183,7 +185,9 @@ Diagrama de Estados do **Objeto Perdido**:
 | **UC2: Cadastrar objeto encontrado** | **RNF01** | O sistema deve responder às buscas em até 2 segundos para consultas simples. |
 | | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. |
 | | **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. |
-| **UC3: Buscar o objeto perdido** | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking
+| **UC3: Buscar o objeto perdido** | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. |
+| | **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. |
+| **UC5: Comprovar titularidade** | **RNF03** | As senhas e tokens de retirada devem expirar em até 72 horas. |
 
 > ⚠️ **Observação** 
 > O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
