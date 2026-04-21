@@ -15,7 +15,7 @@
 > * **Validação Manual:** Existe a possibilidade de enviar características específicas (não listadas no cadastro) para análise direta do **Achados e Perdidos**.
 
 ## 3.2 Especificação do Cenário de Caso de Uso
-📄 UC1: Cadastrar Objeto Encontrado
+📄 UC2: Cadastrar Objeto Encontrado
 
 | Campo | Descrição |
 | :--- | :--- |
@@ -29,7 +29,7 @@
 | **Fluxo alternativo 5** (API de achados e perdidos próximos indisponível) | 14. [Sistema] Identifica que a API para consulta de achados e perdidos próximos está indisponível (retorno de erro ou timeout) <br> 15. [Sistema] Exibe mensagem de erro para o usuário, solicitando para que ele tente novamente mais tarde <br> 10. [Ator] Finder clica em "Voltar a Tela Inicial" e encerra a tentativa |
 | **Pós-condições** | O objeto é registrado no sistema com todas as suas características <br> O objeto é publicado na plataforma para busca <br> O status do objeto será: <br> AGUARDANDO_ENTREGA, se houver ponto de guarda disponível <br> POSSE_FINDER, caso contrário |
 
-📄 UC2: Registrar Custódia
+📄 UC4: Registrar Custódia
 
 | Campo | Descrição |
 | :--- | :--- |
@@ -47,7 +47,7 @@
 > ⚠️ **Observação**  
 > O fluxo de cadastro de objeto encontrado não faz parte do fluxo básico do caso de uso *Registrar Custódia*, sendo executado apenas no fluxo alternativo [FA1], quando o objeto ainda não possui registro prévio no sistema.
 
-🧾 US1 – Afiliar-se
+🧾 UC1 – Afiliar-se
 
 **Eu**, como Dono/Finder de um objeto perdido, ou o próprio Achados e Perdidos  
 **Preciso** realizar meu cadastro na plataforma Find-me  
