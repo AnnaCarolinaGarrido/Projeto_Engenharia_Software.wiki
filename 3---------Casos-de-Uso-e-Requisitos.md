@@ -9,6 +9,10 @@
 ## 3.1 Diagrama de Casos de Uso
 ![Diagrama_CasodeUso](https://github.com/user-attachments/assets/245bf403-3692-4c28-9142-ccc3a794d178)
 
+> **💡 Nota:** O caso de uso *Completar quiz de características* é modelado como uma **extensão** de *Comprovar Titularidade*. 
+> 
+> Ele é apenas uma das opções de validação, não sendo obrigatório (ex: validação via foto). Além disso, o sistema permite a análise de características específicas enviadas pelo usuário — não listadas previamente no cadastro — para validação manual junto à **Secretaria** (ex.: identificar um detalhe de desgaste específico no objeto).
+
 ## 3.2 Especificação do Cenário de Caso de Uso
 📄 UC1: Cadastrar Objeto Encontrado
 
