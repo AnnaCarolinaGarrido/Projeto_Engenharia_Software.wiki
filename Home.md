@@ -18,8 +18,8 @@
 
 ### 3. Especificação do Sistema
 * [3.1 Diagrama de Casos de Uso](3---------Casos-de-Uso-e-Requisitos#31-diagrama-de-casos-de-uso)
-* [3.2 Especificação do Cenário de Caso de Uso](3---------Casos-de-Uso-e-Requisitos#32-especificação-do-cenário-de-caso-de-uso)
+* [3.2 Especificação do Cenário de Caso de Uso](3---------Casos-de-Uso-e-Requisitos#32-especificacao-do-cenario-de-caso-de-uso)
 * [3.3 Diagrama de Estados](3---------Casos-de-Uso-e-Requisitos#33-diagrama-de-estados)
-* [3.4 Protótipo](3---------Casos-de-Uso-e-Requisitos#34-protótipo)
+* [3.4 Protótipo](3---------Casos-de-Uso-e-Requisitos#34-prototipo)
 * [3.5 Requisitos Funcionais](3---------Casos-de-Uso-e-Requisitos#35-requisitos-funcionais)
-* [3.6 Requisitos Não Funcionais](3---------Casos-de-Uso-e-Requisitos#36-requisitos-não-funcionais)
+* [3.6 Requisitos Não Funcionais](3---------Casos-de-Uso-e-Requisitos#36-requisitos-nao-funcionais)
