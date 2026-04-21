@@ -47,7 +47,19 @@
 > ⚠️ **Observação**  
 > O fluxo de cadastro de objeto encontrado não faz parte do fluxo básico do caso de uso *Registrar Custódia*, sendo executado apenas no fluxo alternativo [FA1], quando o objeto ainda não possui registro prévio no sistema.
 
-🧾 US1 – Buscar Objeto Perdido
+🧾 US1 – Afiliar-se
+
+**Eu**, como Dono/Finder de um objeto perdido, ou o próprio Achados e Perdidos  
+**Preciso** realizar meu cadastro na plataforma Find-me  
+**Para** conseguir acessar o aplicativo e utilizar suas funcionalidades de busca e entrega de itens perdidos  
+
+**▪ Considero esta história atendida se:**
+- for possível criar uma nova conta, através do preenchimento de campos obrigatórios (nome, e-mail institucional, tipo de perfil) para registro de usuário no onboarding do aplicativo  
+- for possível selecionar o "Tipo de Perfil" (Estudante/Funcionário ou Responsável por Ponto de Achados e Perdidos) no momento do cadastro  
+- for possível criar uma senha para permitir o login no mesmo perfil após o encerramento de sessão  
+- for possível validar a criação de senha (ex: mínimo de 8 caracteres, incluindo números/caracteres especiais) para garantir a segurança no login
+
+🧾 US2 – Buscar Objeto Perdido
 
 **Eu**, como Dono de um objeto perdido  
 **Preciso** buscar o meu item entre os itens cadastrados através dos filtros de busca  
@@ -63,7 +75,7 @@
   - data do registro  
 - for possível visualizar os detalhes de um item, contendo todas as informações cadastradas e sua localização atual (caso já tenha sido coletado)  
 
-🧾 US2 – Comprovar Titularidade
+🧾 US3 – Comprovar Titularidade
 
 **Eu**, como Dono de um objeto perdido  
 **Preciso** comprovar que o item é meu  
@@ -76,18 +88,6 @@
   - envio de foto  
   - realização de quiz  
 - for retornada uma senha ao final do fluxo, em caso de sucesso  
-
-🧾 US3 – Afiliar-se
-
-**Eu**, como Dono/Finder de um objeto perdido, ou o próprio Achados e Perdidos  
-**Preciso** realizar meu cadastro na plataforma Find-me  
-**Para** conseguir acessar o aplicativo e utilizar suas funcionalidades de busca e entrega de itens perdidos  
-
-**▪ Considero esta história atendida se:**
-- for possível criar uma nova conta, através do preenchimento de campos obrigatórios (nome, e-mail institucional, tipo de perfil) para registro de usuário no onboarding do aplicativo  
-- for possível selecionar o "Tipo de Perfil" (Estudante/Funcionário ou Responsável por Ponto de Achados e Perdidos) no momento do cadastro  
-- for possível criar uma senha para permitir o login no mesmo perfil após o encerramento de sessão  
-- for possível validar a criação de senha (ex: mínimo de 8 caracteres, incluindo números/caracteres especiais) para garantir a segurança no login
 
 > ⚠️ **Observação**  
 > O caso de uso *"Completar quiz"* foi modelado como uma extensão e não possui uma história de usuário independente, pois não representa valor isolado ao usuário, sendo apenas uma variação do processo de comprovação de titularidade.
