@@ -133,20 +133,70 @@ Diagrama de Estados do **Objeto Perdido**:
 
 ### 🗺️ Mapeamento: Casos de Uso x Requisitos Funcionais
 
-| Caso de Uso | ID RF | Descrição do Requisito Funcional |
-| :--- | :--- | :--- |
-| **UC1: Afiliar-se** | **RF01** | O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Secretaria. O usuário padrão pode atuar como Finder ou Dono. |
-| **UC2: Cadastrar objeto encontrado** | **RF02** | O Finder deve poder cadastrar um objeto encontrado com: tipo, marca, cor, local (GPS ou endereço), detalhes adicionais e foto. |
-| | **RF03** | O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários. |
-| | **RF05** | O sistema deve ser capaz de localizar o Ponto de Guarda (Secretaria) mais próximo disponível e retornar essa informação ao Finder após o cadastro. |
-| **UC3: Buscar o objeto perdido** | **RF03** | O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários. |
-| | **RF04** | Os usuários devem poder buscar objetos por palavras-chave, categoria, data e localização. |
-| **UC4: Registrar Custódia** | **RF06** | A Secretaria deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia). |
-| **UC5: Comprovar titularidade** | **RF07** | O Dono deve ser capaz de comprovar sua titularidade por meio de quiz ou envio de informações adicionais. |
-| | **RF08** | O sistema deve aplicar o quiz com base nas informações previamente cadastradas do objeto. |
-| | **RF09** | O sistema deve gerar uma senha única e intransferível após validação bem-sucedida, válida por até 72 horas. |
-| | **RF10** | O sistema deve ser capaz de retirar um item com status reservado da plataforma, até expirar a senha. |
-| | **RF11** | A Secretaria deve ser capaz de validar a senha apresentada pelo Dono para liberar o item. |
+<table>
+  <thead>
+    <tr>
+      <th>Caso de Uso</th>
+      <th>ID RF</th>
+      <th>Descrição do Requisito Funcional</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="1"><strong>UC1: Afiliar-se</strong></td>
+      <td>RF01</td>
+      <td>O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Secretaria. O usuário padrão pode atuar como Finder ou Dono.</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><strong>UC2: Cadastrar objeto encontrado</strong></td>
+      <td>RF02</td>
+      <td>O Finder deve poder cadastrar um objeto encontrado com: tipo, marca, cor, local (GPS ou endereço), detalhes adicionais e foto.</td>
+    </tr>
+    <tr>
+      <td>RF03</td>
+      <td>O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários.</td>
+    </tr>
+    <tr>
+      <td>RF05</td>
+      <td>O sistema deve ser capaz de localizar o Ponto de Guarda (Secretaria) mais próximo disponível e retornar essa informação ao Finder após o cadastro.</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><strong>UC3: Buscar o objeto perdido</strong></td>
+      <td>RF03</td>
+      <td>O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários.</td>
+    </tr>
+    <tr>
+      <td>RF04</td>
+      <td>Os usuários devem poder buscar objetos por palavras-chave, categoria, data e localização.</td>
+    </tr>
+    <tr>
+      <td rowspan="1"><strong>UC4: Registrar Custódia</strong></td>
+      <td>RF06</td>
+      <td>A Secretaria deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia).</td>
+    </tr>
+    <tr>
+      <td rowspan="5"><strong>UC5: Comprovar titularidade</strong></td>
+      <td>RF07</td>
+      <td>O Dono deve ser capaz de comprovar sua titularidade por meio de quiz ou envio de informações adicionais.</td>
+    </tr>
+    <tr>
+      <td>RF08</td>
+      <td>O sistema deve aplicar o quiz com base nas informações previamente cadastradas do objeto.</td>
+    </tr>
+    <tr>
+      <td>RF09</td>
+      <td>O sistema deve gerar uma senha única e intransferível após validação bem-sucedida, válida por até 72 horas.</td>
+    </tr>
+    <tr>
+      <td>RF10</td>
+      <td>O sistema deve ser capaz de retirar um item com status reservado da plataforma, até expirar a senha.</td>
+    </tr>
+    <tr>
+      <td>RF11</td>
+      <td>A Secretaria deve ser capaz de validar a senha apresentada pelo Dono para liberar o item.</td>
+    </tr>
+  </tbody>
+</table>
 
 > ⚠️ **Observação** 
 > Os requisitos RF12 e RF13 não foram incluídos no mapeamento, pois pertencem ao caso de uso *Gerenciar Objetos* (pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado, pois não integra os quatro fluxos principais do projeto *Find-Me* e, portanto, não consta no diagrama de casos de uso, conforme as instruções do projeto.
@@ -171,23 +221,76 @@ Diagrama de Estados do **Objeto Perdido**:
 
 ### 🗺️ Mapeamento: Casos de Uso x Requisitos Não Funcionais
 
-### 🔗 Mapeamento: Casos de Uso x Requisitos Não Funcionais
+<table>
+  <thead>
+    <tr>
+      <th>Caso de Uso</th>
+      <th>ID RNF</th>
+      <th>Descrição do Requisito Não Funcional</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4"><strong>Todos (UC1, UC2, UC3, UC4 e UC5)</strong></td>
+      <td>RNF02</td>
+      <td>A plataforma deve estar disponível 99,5% do tempo, exceto em janelas de manutenção programadas.</td>
+    </tr>
+    <tr>
+      <td>RNF04</td>
+      <td>O sistema deve ser desenvolvido utilizando arquitetura de microsserviços para permitir escalabilidade horizontal.</td>
+    </tr>
+    <tr>
+      <td>RNF07</td>
+      <td>O sistema deve suportar até 500 usuários simultâneos durante períodos de pico (ex: início de semestre).</td>
+    </tr>
+    <tr>
+      <td>RNF10</td>
+      <td>Em caso de falha crítica, o tempo de recuperação do sistema (RTO) não deve ultrapassar 4 horas.</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><strong>UC1: Afiliar-se</strong></td>
+      <td>RNF05</td>
+      <td>O sistema deve garantir autenticação e autorização de usuários.</td>
+    </tr>
+    <tr>
+      <td>RNF11</td>
+      <td>O sistema deve implementar uma política de descarte de dados pessoais (ex: exclusão ou anonimização de dados de usuários inativos após 3 meses) em conformidade com a LGPD.</td>
+    </tr>
+    <tr>
+      <td>RNF12</td>
+      <td>O sistema deve exibir um termo de aceite explícito para coleta e processamento de dados (fotos e atividades) no primeiro acesso.</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><strong>UC2: Cadastrar objeto encontrado</strong></td>
+      <td>RNF01</td>
+      <td>O sistema deve responder às buscas em até 2 segundos para consultas simples.</td>
+    </tr>
+    <tr>
+      <td>RNF08</td>
+      <td>O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono.</td>
+    </tr>
+    <tr>
+      <td>RNF09</td>
+      <td>O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos.</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><strong>UC3: Buscar o objeto perdido</strong></td>
+      <td>RNF08</td>
+      <td>O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono.</td>
+    </tr>
+    <tr>
+      <td>RNF09</td>
+      <td>O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos.</td>
+    </tr>
+    <tr>
+      <td rowspan="1"><strong>UC5: Comprovar titularidade</strong></td>
+      <td>RNF03</td>
+      <td>As senhas e tokens de retirada devem expirar em até 72 horas.</td>
+    </tr>
+  </tbody>
+</table>
 
-| Caso de Uso | ID RNF | Descrição do Requisito Não Funcional |
-| :--- | :--- | :--- |
-| **Todos (UC1, UC2, UC3, UC4 e UC5)** | **RNF02** | A plataforma deve estar disponível 99,5% do tempo, exceto em janelas de manutenção programadas. |
-| | **RNF04** | O sistema deve ser desenvolvido utilizando arquitetura de microsserviços para permitir escalabilidade horizontal. |
-| | **RNF07** | O sistema deve suportar até 500 usuários simultâneos durante períodos de pico (ex: início de semestre). |
-| | **RNF10** | Em caso de falha crítica, o tempo de recuperação do sistema (RTO) não deve ultrapassar 4 horas. |
-| **UC1: Afiliar-se** | **RNF05** | O sistema deve garantir autenticação e autorização de usuários. |
-| | **RNF11** | O sistema deve implementar uma política de descarte de dados pessoais (ex: exclusão ou anonimização de dados de usuários inativos após 3 meses) em conformidade com a LGPD. |
-| | **RNF12** | O sistema deve exibir um termo de aceite explícito para coleta e processamento de dados (fotos e atividades) no primeiro acesso. |
-| **UC2: Cadastrar objeto encontrado** | **RNF01** | O sistema deve responder às buscas em até 2 segundos para consultas simples. |
-| | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. |
-| | **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. |
-| **UC3: Buscar o objeto perdido** | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. |
-| | **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. |
-| **UC5: Comprovar titularidade** | **RNF03** | As senhas e tokens de retirada devem expirar em até 72 horas. |
+> ⚠️ **Observação** > O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
 
 > ⚠️ **Observação** 
 > O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
