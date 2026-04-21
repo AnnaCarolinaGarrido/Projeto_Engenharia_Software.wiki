@@ -290,7 +290,6 @@ Diagrama de Estados do **Objeto Perdido**:
   </tbody>
 </table>
 
-> ⚠️ **Observação** > O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
-
 > ⚠️ **Observação** 
 > O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
+
