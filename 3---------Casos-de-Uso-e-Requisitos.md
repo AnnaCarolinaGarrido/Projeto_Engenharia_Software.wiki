@@ -59,7 +59,7 @@
 - for possível criar uma senha para permitir o login no mesmo perfil após o encerramento de sessão  
 - for possível validar a criação de senha (ex: mínimo de 8 caracteres, incluindo números/caracteres especiais) para garantir a segurança no login
 
-🧾 US2 – Buscar Objeto Perdido
+🧾 UC3 – Buscar Objeto Perdido
 
 **Eu**, como Dono de um objeto perdido  
 **Preciso** buscar o meu item entre os itens cadastrados através dos filtros de busca  
@@ -75,7 +75,7 @@
   - data do registro  
 - for possível visualizar os detalhes de um item, contendo todas as informações cadastradas e sua localização atual (caso já tenha sido coletado)  
 
-🧾 US3 – Comprovar Titularidade
+🧾 UC5 – Comprovar Titularidade
 
 **Eu**, como Dono de um objeto perdido  
 **Preciso** comprovar que o item é meu  
