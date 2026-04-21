@@ -175,12 +175,15 @@ Diagrama de Estados do **Objeto Perdido**:
 | :--- | :--- | :--- |
 | **Todos (UC1, UC2, UC3, UC4 e UC5)** | **RNF02** | A plataforma deve estar disponível 99,5% do tempo, exceto em janelas de manutenção programadas. |
 | | **RNF04** | O sistema deve ser desenvolvido utilizando arquitetura de microsserviços para permitir escalabilidade horizontal. |
-| | **RNF05** | O sistema deve garantir autenticação e autorização de usuários. |
 | | **RNF07** | O sistema deve suportar até 500 usuários simultâneos durante períodos de pico (ex: início de semestre). |
 | | **RNF10** | Em caso de falha crítica, o tempo de recuperação do sistema (RTO) não deve ultrapassar 4 horas. |
+| **UC1: Afiliar-se** | **RNF05** | O sistema deve garantir autenticação e autorização de usuários. |
 | | **RNF11** | O sistema deve implementar uma política de descarte de dados pessoais (ex: exclusão ou anonimização de dados de usuários inativos após 3 meses) em conformidade com a LGPD. |
-| **UC1: Afiliar-se** | **RNF12** | O sistema deve exibir um termo de aceite explícito para coleta e processamento de dados (fotos e atividades) no primeiro acesso. |
+| | **RNF12** | O sistema deve exibir um termo de aceite explícito para coleta e processamento de dados (fotos e atividades) no primeiro acesso. |
 | **UC2: Cadastrar objeto encontrado** | **RNF01** | O sistema deve responder às buscas em até 2 segundos para consultas simples. |
 | | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. |
 | | **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. |
-| **UC3: Buscar o objeto perdido** | **RNF08**
+| **UC3: Buscar o objeto perdido** | **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking
+
+> ⚠️ **Observação** 
+> O RNF06 não foi incluído no mapeamento pois faz parte de outro caso de uso não abordado (*Gerenciar Objetos* pertencente ao Achados e Perdidos). Este caso de uso não foi referenciado pois não faz parte dos 4 casos de uso principais do fluxo do Find-Me e, portanto, não está presente no diagrama de caso de uso, conforme instruções do projeto.
