@@ -92,8 +92,7 @@
 > ⚠️ **Observação**  
 > O caso de uso *"Completar quiz"* foi modelado como uma extensão e não possui uma história de usuário independente, pois não representa valor isolado ao usuário, sendo apenas uma variação do processo de comprovação de titularidade.
 
-## 3.3 Diagrama de Estados 
-Diagrama de Estados do **Objeto Perdido**:
+## 3.3 Diagrama de Estados do **Objeto Perdido**
 
 ![Diagrama_Estados](https://github.com/user-attachments/assets/8fd1fb2f-92f9-4942-bb73-fed7098facc4)
 
