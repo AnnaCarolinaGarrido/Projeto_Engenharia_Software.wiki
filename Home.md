@@ -16,6 +16,10 @@
 * [2.1 Modelo de Negócio Proposto (To Be)](2---------Contexto-de-Negócio-e-Processos#21-modelo-de-negócio-proposto-to-be)
 * [2.2 Diagrama de Classes de Domínio](2---------Contexto-de-Negócio-e-Processos#22-diagrama-de-classes-de-dominio)
 
-### [3 Casos de Uso e Requisitos](3---------Casos-de-Uso-e-Requisitos)
-* [3.1 Diagrama de Casos de Uso](3---------Casos-de-Uso-e-Requisitos#31-diagrama-de-casos-de-uso)
-* [3.2 Especificação do Cenário de Caso de Uso](3---------Casos-de-Uso-e-Requisitos#32-casos-de-uso-e-requisitos)
+### 3. Especificação do Sistema
+* [3.1 Diagrama de Casos de Uso](#31-diagrama-de-casos-de-uso)
+* [3.2 Especificação do Cenário de Caso de Uso](#32-especificação-do-cenário-de-caso-de-uso)
+* [3.3 Diagrama de Estados](#33-diagrama-de-estados)
+* [3.4 Protótipo](#34-protótipo)
+* [3.5 Requisitos Funcionais](#35-requisitos-funcionais)
+* [3.6 Requisitos Não Funcionais](#36-requisitos-não-funcionais)
