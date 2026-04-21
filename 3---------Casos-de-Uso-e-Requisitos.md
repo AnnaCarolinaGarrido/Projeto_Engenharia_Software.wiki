@@ -9,7 +9,8 @@
 ## 3.1 Diagrama de Casos de Uso
 ![Diagrama_CasodeUso](https://github.com/user-attachments/assets/245bf403-3692-4c28-9142-ccc3a794d178)
 
-> **💡 OBS:** O caso de uso *Completar quiz de características* é modelado como uma **extensão** de *Comprovar Titularidade*. 
+> ⚠️ **Observação**  
+> O caso de uso *Completar quiz de características* é modelado como uma **extensão** de *Comprovar Titularidade*. 
 > * **Não é obrigatório:** O fluxo de validação de titularidade pode ser resolvido via foto (quando for um documento por foto por exemplo) ou outros métodos.
 > * **Validação Manual:** Existe a possibilidade de enviar características específicas (não listadas no cadastro) para análise direta do **Achados e Perdidos**.
 
