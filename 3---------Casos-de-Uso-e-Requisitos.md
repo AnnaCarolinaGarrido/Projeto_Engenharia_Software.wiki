@@ -140,3 +140,10 @@ Diagrama de Estados do **Objeto Perdido**:
 | **RNF03** | As senhas e tokens de retirada devem expirar em até 72 horas. | Segurança |
 | **RNF04** | O sistema deve ser desenvolvido utilizando arquitetura de microsserviços para permitir escalabilidade horizontal. | Arquitetura |
 | **RNF05** | O sistema deve garantir autenticação e autorização de usuários. | Segurança |
+| **RNF06** | O sistema deve manter um log de auditoria de todas as entregas de itens realizadas para evitar fraudes. | Confiabilidade / Segurança |
+| **RNF07** | O sistema deve suportar até 500 usuários simultâneos durante períodos de pico (ex: início de semestre). | Escalabilidade |
+| **RNF08** | O sistema deve gerar e exibir apenas o contorno (masking) do objeto na listagem pública para proteger a privacidade do dono. | Segurança / Privacidade |
+| **RNF09** | O sistema deve aplicar filtros de pré-processamento para garantir que o contorno gerado seja reconhecível, mesmo com fundos complexos. | Usabilidade |
+| **RNF10** | Em caso de falha crítica, o tempo de recuperação do sistema (RTO) não deve ultrapassar 4 horas. | Resiliência |
+| **RNF11** | O sistema deve implementar uma política de descarte de dados pessoais (ex: exclusão ou anonimização de dados de usuários inativos após 3 meses) em conformidade com a LGPD. | Privacidade |
+| **RNF12** | O sistema deve exibir um termo de aceite explícito para coleta e processamento de dados (fotos e atividades) no primeiro acesso. | Privacidade |
