@@ -2,7 +2,7 @@
 👤 Personas
 * **Finder**: quem encontrou o objeto perdido
 * **Dono**: quem perdeu o objeto
-* **Ponto de guarda/Secretaria**: Responsável por armazenar o item até a retirada
+* **Achados e Perdidos/Ponto de guarda**: Responsável por armazenar o item até a retirada
 
 ---
 
@@ -67,7 +67,7 @@
 
 **Eu**, como Dono de um objeto perdido  
 **Preciso** comprovar que o item é meu  
-**Para** conseguir a senha para recuperá-lo no ponto de guarda (secretaria)  
+**Para** conseguir a senha para recuperá-lo no ponto de guarda (achados e perdidos)  
 
 **▪ Considero esta história atendida se:**
 - for possível clicar na opção **"É meu"** e ser redirecionado para o fluxo de comprovação  
@@ -107,7 +107,7 @@ Diagrama de Estados do **Objeto Perdido**:
 ![Prototipo_Dono_p1](https://github.com/user-attachments/assets/44330b34-ba47-42db-b0af-2f17690273e2)
 ![Prototipo_Dono_p2](https://github.com/user-attachments/assets/d882f67f-64fa-4f1c-af8b-d98e80f7b0bd)
 
-🏢 Fluxo da Secretaria
+🏢 Fluxo do Achados e perdidos
 ![Prototipo_Secretaria_p1](https://github.com/user-attachments/assets/82c600b7-e594-4233-a1c8-5841cf16e81b)
 ![Prototipo_Secretaria_p2](https://github.com/user-attachments/assets/ff766fa0-459b-4408-97e4-a556cd105de9)
 
@@ -117,19 +117,19 @@ Diagrama de Estados do **Objeto Perdido**:
 
 | ID | Descrição |
 |----|----------|
-| **RF01** | O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Secretaria. O usuário padrão pode atuar como Finder ou Dono. |
+| **RF01** | O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Achados e perdidos/Ponto de Guarda. O usuário padrão pode atuar como Finder ou Dono. |
 | **RF02** | O Finder deve poder cadastrar um objeto encontrado com: tipo, marca, cor, local (GPS ou endereço), detalhes adicionais e foto. <br> O sistema deve publicar o objeto encontrado na plataforma e torná-lo pesquisável pelos demais usuários. |
 | **RF03** | O sistema deve permitir a visualização dos objetos cadastrados na plataforma. |
 | **RF04** | Os usuários devem poder buscar objetos por palavras-chave, categoria, data e localização. |
-| **RF05** | O sistema deve ser capaz de localizar o Ponto de Guarda (Secretaria) mais próximo disponível e retornar essa informação ao Finder após o cadastro. |
-| **RF06** | A Secretaria deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia). |
+| **RF05** | O sistema deve ser capaz de localizar o Ponto de Guarda mais próximo disponível e retornar essa informação ao Finder após o cadastro. |
+| **RF06** | O Ponto de Guarda deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia). |
 | **RF07** | O Dono deve ser capaz de comprovar sua titularidade por meio de quiz ou envio de informações adicionais. |
 | **RF08** | O sistema deve aplicar o quiz com base nas informações previamente cadastradas do objeto. |
 | **RF09** | O sistema deve gerar uma senha única e intransferível após validação bem-sucedida, válida por até 72 horas. |
 | **RF10** | O sistema deve permitir a retirada de um item com status reservado da plataforma até a expiração da senha. |
-| **RF11** | A Secretaria deve ser capaz de validar a senha apresentada pelo Dono para liberar o item. |
+| **RF11** | O Ponto de Guarda deve ser capaz de validar a senha apresentada pelo Dono para liberar o item. |
 | **RF12** | O sistema deve manter histórico de objetos perdidos, encontrados e devolvidos por usuário. |
-| **RF13** | O sistema deve sinalizar objetos não reclamados após 90 dias para a Secretaria e retirá-los da plataforma. |
+| **RF13** | O sistema deve sinalizar objetos não reclamados após 90 dias para o Ponto de Guarda e retirá-los da plataforma. |
 
 ### 🗺️ Mapeamento: Casos de Uso x Requisitos Funcionais
 
@@ -145,7 +145,7 @@ Diagrama de Estados do **Objeto Perdido**:
     <tr>
       <td rowspan="1"><strong>UC1: Afiliar-se</strong></td>
       <td>RF01</td>
-      <td>O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e Secretaria. O usuário padrão pode atuar como Finder ou Dono.</td>
+      <td>O sistema deve permitir o cadastro de usuários nos perfis: Aluno/Funcionário (Usuário Padrão) e  Achados e perdidos/Ponto de Guarda. O usuário padrão pode atuar como Finder ou Dono.</td>
     </tr>
     <tr>
       <td rowspan="3"><strong>UC2: Cadastrar objeto encontrado</strong></td>
@@ -158,7 +158,7 @@ Diagrama de Estados do **Objeto Perdido**:
     </tr>
     <tr>
       <td>RF05</td>
-      <td>O sistema deve ser capaz de localizar o Ponto de Guarda (Secretaria) mais próximo disponível e retornar essa informação ao Finder após o cadastro.</td>
+      <td>O sistema deve ser capaz de localizar o Ponto de Guarda mais próximo disponível e retornar essa informação ao Finder após o cadastro.</td>
     </tr>
     <tr>
       <td rowspan="2"><strong>UC3: Buscar o objeto perdido</strong></td>
@@ -172,7 +172,7 @@ Diagrama de Estados do **Objeto Perdido**:
     <tr>
       <td rowspan="1"><strong>UC4: Registrar Custódia</strong></td>
       <td>RF06</td>
-      <td>A Secretaria deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia).</td>
+      <td>O Ponto de Guarda deve ser capaz de confirmar o recebimento do item e registrar informações de armazenamento (registrar custódia).</td>
     </tr>
     <tr>
       <td rowspan="5"><strong>UC5: Comprovar titularidade</strong></td>
@@ -193,7 +193,7 @@ Diagrama de Estados do **Objeto Perdido**:
     </tr>
     <tr>
       <td>RF11</td>
-      <td>A Secretaria deve ser capaz de validar a senha apresentada pelo Dono para liberar o item.</td>
+      <td>O Ponto de Guarda deve ser capaz de validar a senha apresentada pelo Dono para liberar o item.</td>
     </tr>
   </tbody>
 </table>
