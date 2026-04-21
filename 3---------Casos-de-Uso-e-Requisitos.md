@@ -11,7 +11,7 @@
 
 > **💡 Nota:** O caso de uso *Completar quiz de características* é modelado como uma **extensão** de *Comprovar Titularidade*. 
 > 
-> Ele é apenas uma das opções de validação, não sendo obrigatório (ex: validação via foto). Além disso, o sistema permite a análise de características específicas enviadas pelo usuário — não listadas previamente no cadastro — para validação manual junto à **Secretaria** (ex.: identificar um detalhe de desgaste específico no objeto).
+> O caso de uso *Completar quiz de características* é uma extensão de *Comprovar Titularidade*. Ele representa uma das formas de validar a posse do objeto, mas não é obrigatório; o sistema também suporta validações por foto ou análise manual da Secretaria. Isso permite que o usuário envie características específicas (não listadas no cadastro original, como um detalhe de desgaste específico), garantindo flexibilidade para casos onde o objeto apresenta detalhes únicos..
 
 ## 3.2 Especificação do Cenário de Caso de Uso
 📄 UC1: Cadastrar Objeto Encontrado
