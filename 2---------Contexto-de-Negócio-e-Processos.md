@@ -8,12 +8,12 @@ O FIND-ME atua no contexto de serviços de utilidade pública digital, conectand
 <img width="1160" height="861" alt="UML Class Diagram - Frame 1" src="https://github.com/user-attachments/assets/a37d9a2d-70b0-414f-ae5e-0d0bdbc38f53" />
 
 
-| Classes | Descrição |
-|---|---|
-| Usuário | Representa qualquer pessoa cadastrada no sistema. Pode assumir um dos três papéis: Dono (quem perdeu o objeto), Finder (quem encontrou) ou Secretária (responsável pelo ponto de guarda). |
-| Objeto | Item físico perdido ou encontrado. Armazena as características do item (tipo, descrição, cor, foto e valor estimado) e seu status atual no ciclo de vida do processo. |
-| Ocorrencia | Registro formal de um evento de perda ou achado. Vincula um Usuário a um Objeto em uma data, horário e local específicos, sendo o ponto central do fluxo do sistema. |
-| QuizCaracteristicas | Questionário conduzido presencialmente pela Secretária para verificar se o Dono é o legítimo proprietário do objeto. Registra as respostas e o resultado da avaliação. |
-| Senha | Token único e temporário gerado pela Secretária após a aprovação no quiz. É apresentado pelo Dono no ato da retirada do objeto e expira em 24 horas. |
-| Recompensa | Registro do valor acordado entre Dono e Finder pela devolução do objeto. O valor é limitado a 7% do valor declarado pelo Dono e só é gerado após a devolução confirmada. |
-| PontoDeGuarda | Local físico responsável por receber e custodiar o objeto encontrado até que o Dono legítimo o retire. Gerenciado pela Secretária. |
+| Classe | Descrição | Atributos | Observações |
+|---|---|---|---|
+| **Usuario** | Pessoa que interage com o sistema, podendo registrar tanto uma perca quanto um achado | `id`, `nome`, `email` | Um mesmo usuário pode assumir o papel de Dono ou Finder dependendo do contexto |
+| **OcorrenciaDePerca** | Registro formal feito pelo usuário quando perde um objeto | `id`, `dataHora`, `local` | Criada junto com seu Objeto. Multiplicidade `0..*` — um usuário pode ter várias |
+| **OcorrenciaDeAchado** | Registro formal feito pelo usuário quando encontra um objeto | `id`, `dataHora`, `local` | Criada junto com seu Objeto. Entregue fisicamente a um PontoDeGuarda |
+| **Objeto** | Representa o item físico descrito em uma ocorrência | `id`, `status`, `tipo` | Não existe sem uma ocorrência. Cada ocorrência tem exatamente um objeto |
+| **Características** | Atributos flexíveis que descrevem um objeto (cor, marca, tamanho, etc.) | `chave`, `valor` | Modelo chave-valor permite descrever qualquer tipo de objeto sem estrutura fixa |
+| **PontoDeGuarda** | Local físico onde objetos encontrados são entregues e custodiados | `id`, `nome`, `endereco` | Um ponto pode custodiar várias ocorrências de achado |
+| **ControladorDeOcorrencias** | Responsável por verificar correspondências entre Ocorrências | `id` |  |
