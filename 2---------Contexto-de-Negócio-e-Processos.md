@@ -1,7 +1,7 @@
 O FIND-ME atua no contexto de serviços de utilidade pública digital, conectando três perfis de usuário: o Dono (quem perdeu o objeto), o Finder (quem o encontrou) e a Secretaria/Ponto de Guarda (quem custodia o item). A plataforma funciona como intermediadora, garantindo privacidade, rastreabilidade e segurança na devolução.
 
 ## 2.1        Modelo de Negócio Proposto  (To Be). 
-<img width="1406" height="592" alt="bpmnToBe" src="https://github.com/user-attachments/assets/cb37ec7c-697a-4fd1-9004-134b445da27a" />
+<img width="1406" height="530" alt="bpmnToBe" src="https://github.com/user-attachments/assets/cb37ec7c-697a-4fd1-9004-134b445da27a" />
 
  
 ## 2.2        Diagrama de Classes de Domínio. 
