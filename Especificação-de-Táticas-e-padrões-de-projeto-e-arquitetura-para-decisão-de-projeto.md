@@ -13,7 +13,7 @@ O sistema é organizado em quatro camadas principais, com fluxo de dependência 
 - **Repository**: abstrai persistência e consultas ao banco, dando acesso às entidades `Usuario`, `Ocorrencia`, `Correspondencia`, `ComprovadorDeTitularidade` e `Notificacao`.
 - **Model**: entidades de domínio, value objects e enums. Inclui `Usuario` (abstrata), `UsuarioPadrão`, `PontoDeGuarda`, `Ocorrencia`, `Objeto`, `Correspondencia`, `Notificacao`, `ComprovadorDeTitularidade`, além dos enums `StatusBusca`, `OcorrenciaType` e `TipoNotificacao`.
 
-A camada de Services é o coração da arquitetura: cada service é uma classe gerenciada pelo ❗️container de injeção de dependências❗️ reutilizada em todos os controllers que dela dependem. Isso garante que ajustes em qualquer regra de negócio (por exemplo, alterar o TTL do token de retirada de 72h para 48h) se propaguem automaticamente a todos os controllers que utilizam aquele service, atendendo ao princípio de manutenibilidade centralizada.
+A camada de Services é o coração da arquitetura: cada service é uma classe reutilizada em todos os controllers que dela dependem. Isso garante que ajustes em qualquer regra de negócio se propaguem automaticamente a todos os controllers que utilizam aquele service, dessa forma colaborando para a manutenção do código 
 
 ## 4.3 Padrões de Projeto Adotados
 
