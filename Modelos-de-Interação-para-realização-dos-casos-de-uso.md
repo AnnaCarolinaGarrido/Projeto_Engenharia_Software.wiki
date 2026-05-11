@@ -233,7 +233,103 @@ A chamada `atualizarCaches()` no `CatalogoService` aparece em todo fluxo de escr
 
 Controllers de busca (`BuscaController`) são distintos dos controllers de operação (`OcorrenciaController`, `CustodiaController`, `TitularidadeController`), um indicativo de separação de responsabilidades próxima ao padrão CQRS.
 
+    <svg width="1550" height="2150" viewBox="0 0 1550 2150" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" fill="#333" />
+            </marker>
+        </defs>
+        <!-- Lifelines -->
+        <line x1="60"   y1="100" x2="60"   y2="2100" class="lifeline"/>
+        <line x1="220"  y1="100" x2="220"  y2="2100" class="lifeline"/>
+        <line x1="380"  y1="100" x2="380"  y2="2100" class="lifeline"/>
+        <line x1="540"  y1="100" x2="540"  y2="2100" class="lifeline"/>
+        <line x1="700"  y1="100" x2="700"  y2="2100" class="lifeline"/>
+        <line x1="860"  y1="100" x2="860"  y2="2100" class="lifeline"/>
+        <line x1="1020" y1="100" x2="1020" y2="2100" class="lifeline"/>
+        <line x1="1180" y1="100" x2="1180" y2="2100" class="lifeline"/>
+        <line x1="1340" y1="100" x2="1340" y2="2100" class="lifeline"/>
+        <line x1="1480" y1="100" x2="1480" y2="2100" class="lifeline"/>
+        <!-- Participants -->
+        <g transform="translate(60,80)"><circle cx="0" cy="0" r="8" fill="none" stroke="black"/><line x1="0" y1="8" x2="0" y2="25" stroke="black"/><line x1="-10" y1="15" x2="10" y2="15" stroke="black"/><line x1="0" y1="25" x2="-8" y2="40" stroke="black"/><line x1="0" y1="25" x2="8" y2="40" stroke="black"/><text x="0" y="55" class="actor-text">Dono</text></g>
+        <g transform="translate(220,110)"><rect x="-60" y="0" width="120" height="30" fill="#E1F5FE" stroke="#00AEEF" class="box-rect"/><text y="19" class="box-text" fill="#00AEEF">Interface Mobile</text></g>
+        <g transform="translate(380,110)"><rect x="-60" y="0" width="120" height="30" fill="#F3E5F5" stroke="#A64D79" class="box-rect"/><text y="19" class="box-text" fill="#A64D79">BuscaController</text></g>
+        <g transform="translate(540,110)"><rect x="-60" y="0" width="120" height="30" fill="#E1F5FE" stroke="#00AEEF" class="box-rect"/><text y="19" class="box-text" fill="#00AEEF">CatalogoService</text></g>
+        <g transform="translate(700,110)"><rect x="-60" y="0" width="120" height="30" fill="#FFE0E0" stroke="#FF5252" class="box-rect"/><text y="19" class="box-text" fill="#FF5252">ObjetoRepository</text></g>
+        <g transform="translate(860,110)"><rect x="-75" y="0" width="150" height="30" fill="#F3E5F5" stroke="#A64D79" class="box-rect"/><text y="19" class="box-text" fill="#A64D79">TitularidadeController</text></g>
+        <g transform="translate(1020,110)"><rect x="-70" y="0" width="140" height="30" fill="#E8F5E9" stroke="#6AA84F" class="box-rect"/><text y="19" class="box-text" fill="#6AA84F">TitularidadeService</text></g>
+        <g transform="translate(1180,110)"><rect x="-75" y="0" width="150" height="30" fill="#FFF3E0" stroke="#FF8C00" class="box-rect"/><text y="19" class="box-text" fill="#FF8C00">ComprovacaoPorQuiz</text></g>
+        <g transform="translate(1340,110)"><rect x="-55" y="0" width="110" height="30" fill="#F5F5F5" stroke="#9E9E9E" class="box-rect"/><text y="19" class="box-text" fill="#9E9E9E">TokenService</text></g>
+        <g transform="translate(1480,110)"><rect x="-55" y="0" width="110" height="30" fill="#FFE0E0" stroke="#FF5252" class="box-rect"/><text y="19" class="box-text" fill="#FF5252">TokenRepository</text></g>
+        <!-- Messages -->
+        <path d="M 60 190 L 220 190" class="arrow"/><text x="140" y="185" class="label-text" text-anchor="middle">Seleciona barra de pesquisa</text>
+        <path d="M 220 220 L 60 220" class="arrow-dashed"/><text x="140" y="215" class="label-text" text-anchor="middle">Exibe campo e filtros</text>
+        <path d="M 60 250 L 220 250" class="arrow"/><text x="140" y="245" class="label-text" text-anchor="middle">Insere chaves de busca</text>
+        <path d="M 220 280 L 380 280" class="arrow"/><text x="300" y="275" class="label-text" text-anchor="middle">listarObjetos(filtros[])</text>
+        <path d="M 380 310 L 540 310" class="arrow"/><text x="460" y="305" class="label-text" text-anchor="middle">getAllAchadosFiltered(filtros[])</text>
 
+        <rect x="440" y="330" width="360" height="150" class="group-box" stroke="#666"/>
+        <text x="445" y="345" font-weight="bold" font-family="Arial" font-size="10">loop [cada objeto cadastrado]</text>
+        <path d="M 540 370 L 700 370" class="arrow"/><text x="620" y="365" class="label-text" text-anchor="middle">getByType(type: achado)</text>
+        <path d="M 700 400 L 540 400" class="arrow-dashed"/><text x="620" y="395" class="label-text" text-anchor="middle">ObjetoAchado</text>
+        <path d="M 540 430 L 570 430 L 570 460 L 540 460" class="arrow"/><text x="580" y="450" class="label-text">verifyFilter(ObjetoAchado, filtros[])</text>
+
+        <path d="M 540 510 L 380 510" class="arrow-dashed"/><text x="460" y="505" class="label-text" text-anchor="middle">result[]</text>
+        <path d="M 380 540 L 220 540" class="arrow-dashed"/><text x="300" y="535" class="label-text" text-anchor="middle">listaFiltrada[]</text>
+        <path d="M 220 570 L 60 570" class="arrow-dashed"/><text x="140" y="565" class="label-text" text-anchor="middle">Exibe achados correspondentes</text>
+
+        <path d="M 60 620 L 220 620" class="arrow"/><text x="140" y="615" class="label-text" text-anchor="middle">Seleciona Objeto</text>
+        <path d="M 220 650 L 380 650" class="arrow"/><text x="300" y="645" class="label-text" text-anchor="middle">buscarObjeto(objetoId)</text>
+        <path d="M 380 680 L 540 680" class="arrow"/><text x="460" y="675" class="label-text" text-anchor="middle">getDetalhes(objetoId)</text>
+        <path d="M 540 710 L 700 710" class="arrow"/><text x="620" y="705" class="label-text" text-anchor="middle">getById(objetoId)</text>
+        <path d="M 700 740 L 540 740" class="arrow-dashed"/><text x="620" y="735" class="label-text" text-anchor="middle">ObjetoAchado.detalhes[]</text>
+        <path d="M 540 770 L 380 770" class="arrow-dashed"/><text x="460" y="765" class="label-text" text-anchor="middle">detalhesAchado[]</text>
+        <path d="M 380 785 L 220 785" class="arrow-dashed"/><text x="300" y="780" class="label-text" text-anchor="middle">detalhesAchado[]</text>
+        <path d="M 220 800 L 60 800" class="arrow-dashed"/><text x="140" y="795" class="label-text" text-anchor="middle">Exibir detalhes</text>
+
+        <path d="M 60 850 L 220 850" class="arrow"/><text x="140" y="845" class="label-text" text-anchor="middle">Seleciona "O item é meu"</text>
+        <path d="M 220 880 L 860 880" class="arrow"/><text x="540" y="875" class="label-text" text-anchor="middle">listarTiposComprovacao()</text>
+        <path d="M 860 910 L 1020 910" class="arrow"/><text x="940" y="905" class="label-text" text-anchor="middle">listarMetodosComprovar()</text>
+        <path d="M 1020 940 L 860 940" class="arrow-dashed"/><text x="940" y="935" class="label-text" text-anchor="middle">metodosDisponiveis[]</text>
+        <path d="M 860 970 L 220 970" class="arrow-dashed"/><text x="540" y="955" class="label-text" text-anchor="middle">metodosDisponiveis[]</text>
+
+        <path d="M 60 1020 L 220 1020" class="arrow"/><text x="140" y="1015" class="label-text" text-anchor="middle">Seleciona "Completar Quiz"</text>
+        <path d="M 220 1050 L 860 1050" class="arrow"/><text x="540" y="1045" class="label-text" text-anchor="middle">gerarQuiz(objetoId)</text>
+        <path d="M 860 1080 L 1020 1080" class="arrow"/><text x="940" y="1075" class="label-text" text-anchor="middle">gerarComprovacaoQuiz(objetoId)</text>
+        <path d="M 1020 1110 L 1180 1110" class="arrow"/><text x="1100" y="1105" class="label-text" text-anchor="middle">gerarQuestionario(objetoId)</text>
+        <path d="M 1180 1140 L 540 1140" class="arrow"/><text x="860" y="1135" class="label-text" text-anchor="middle">getDetalhesSensiveis(objetoId)</text>
+        <path d="M 540 1170 L 700 1170" class="arrow"/><text x="620" y="1165" class="label-text" text-anchor="middle">getById(objetoId)</text>
+        <path d="M 700 1200 L 540 1200" class="arrow-dashed"/><text x="620" y="1195" class="label-text" text-anchor="middle">ObjetoAchado.detalhesSensiveis[]</text>
+        <path d="M 540 1230 L 1180 1230" class="arrow-dashed"/><text x="860" y="1225" class="label-text" text-anchor="middle">detalhesSensiveisAchado[]</text>
+        <path d="M 1180 1260 L 1210 1260 L 1210 1290 L 1180 1290" class="arrow"/><text x="1220" y="1280" class="label-text">gerarPerguntas()</text>
+        <path d="M 1180 1315 L 1020 1315" class="arrow-dashed"/><text x="1100" y="1310" class="label-text" text-anchor="middle">questionario[]</text>
+        <path d="M 1020 1335 L 860 1335" class="arrow-dashed"/><text x="940" y="1330" class="label-text" text-anchor="middle">questionario[]</text>
+        <path d="M 860 1355 L 220 1355" class="arrow-dashed"/><text x="540" y="1350" class="label-text" text-anchor="middle">questionario[]</text>
+
+        <path d="M 60 1380 L 220 1380" class="arrow"/><text x="140" y="1375" class="label-text" text-anchor="middle">Preenche Questionário</text>
+        <path d="M 220 1410 L 860 1410" class="arrow"/><text x="540" y="1405" class="label-text" text-anchor="middle">responderQuiz(respostas[])</text>
+        <path d="M 860 1440 L 1020 1440" class="arrow"/><text x="940" y="1435" class="label-text" text-anchor="middle">comprovar(respostas[])</text>
+        <path d="M 1020 1470 L 540 1470" class="arrow"/><text x="780" y="1465" class="label-text" text-anchor="middle">getDetalhesSensiveis(objetoId)</text>
+        <path d="M 540 1500 L 1180 1500" class="arrow-dashed"/><text x="860" y="1495" class="label-text" text-anchor="middle">detalhesSensiveisAchado[]</text>
+        <path d="M 1180 1530 L 1210 1530 L 1210 1560 L 1180 1560" class="arrow"/><text x="1220" y="1550" class="label-text">compararRespostas()</text>
+        <path d="M 1180 1590 L 1020 1590" class="arrow-dashed"/><text x="1100" y="1585" class="label-text" text-anchor="middle">resultado</text>
+        <path d="M 1020 1610 L 860 1610" class="arrow-dashed"/><text x="940" y="1605" class="label-text" text-anchor="middle">resultado</text>
+        <path d="M 860 1630 L 220 1630" class="arrow-dashed"/><text x="540" y="1625" class="label-text" text-anchor="middle">resultado</text>
+
+        <rect x="40" y="1640" width="1490" height="420" class="group-box" stroke="#333"/>
+        <text x="50" y="1660" font-weight="bold" font-family="Arial" font-size="11" fill="#000">[Caso resultado positivo]</text>
+        <path d="M 220 1690 L 860 1690" class="arrow"/><text x="540" y="1685" class="label-text" text-anchor="middle">gerarToken()</text>
+        <path d="M 860 1720 L 1340 1720" class="arrow"/><text x="1100" y="1715" class="label-text" text-anchor="middle">gerarToken()</text>
+        <path d="M 1340 1750 L 1480 1750" class="arrow"/><text x="1410" y="1745" class="label-text" text-anchor="middle">salvar(senha)</text>
+        <path d="M 1480 1780 L 1340 1780" class="arrow-dashed"/><text x="1410" y="1775" class="label-text" text-anchor="middle">Senha salva!</text>
+        <path d="M 1340 1810 L 860 1810" class="arrow-dashed"/><text x="1100" y="1805" class="label-text" text-anchor="middle">senha</text>
+        <path d="M 860 1850 L 540 1850" class="arrow"/><text x="700" y="1845" class="label-text" text-anchor="middle">setStatus(objetoId, RESERVADO)</text>
+        <path d="M 540 1880 L 700 1880" class="arrow"/><text x="620" y="1875" class="label-text" text-anchor="middle">setStatus(objetoId, RESERVADO)</text>
+        <path d="M 700 1910 L 540 1910" class="arrow-dashed"/><text x="620" y="1905" class="label-text" text-anchor="middle">Status alterado</text>
+        <path d="M 540 1950 L 860 1950" class="arrow-dashed"/><text x="700" y="1945" class="label-text" text-anchor="middle">Sucesso</text>
+        <path d="M 860 1990 L 220 1990" class="arrow-dashed"/><text x="540" y="1985" class="label-text" text-anchor="middle">senha</text>
+        <path d="M 220 2040 L 60 2040" class="arrow-dashed"/><text x="140" y="2035" class="label-text" text-anchor="middle">Exibe aprovação e senha</text>
+    </svg>
 
 
 
