@@ -6,9 +6,9 @@ O Find-Me adota uma **Arquitetura em Camadas baseada em MVC server-side com cama
 
 ## 4.2 Estrutura em Camadas
 
-O sistema é organizado em quatro camadas principais, com fluxo de dependência unidirecional, ou seja camadas superiores conhecem as inferiores, nunca o contrário:
+O sistema é organizado em quatro camadas principais, com fluxo de dependência unidirecional, ou seja camadas superiores conhecem as inferiores:
 
-- **Controller**: recebe requisições HTTP, valida entrada, delega para services e retorna respostas. 
+- **Controller**: valida entrada, delega para services que retornam respostas. 
 - **Service**: concentra regras de negócio e orquestração. São classes injetáveis e reutilizáveis entre múltiplos controllers. Inclui o `MatchService` (já presente no diagrama) e os demais services derivados das operações do diagrama: `OcorrenciaService`, `TitularidadeService`, `NotificacaoService`, `CustodiaService`, `TokenService` e `AuthService`.
 - **Repository**: abstrai persistência e consultas ao banco, dando acesso às entidades `Usuario`, `Ocorrencia`, `Correspondencia`, `ComprovadorDeTitularidade` e `Notificacao`.
 - **Model**: entidades de domínio, value objects e enums. Inclui `Usuario` (abstrata), `UsuarioPadrão`, `PontoDeGuarda`, `Ocorrencia`, `Objeto`, `Correspondencia`, `Notificacao`, `ComprovadorDeTitularidade`, além dos enums `StatusBusca`, `OcorrenciaType` e `TipoNotificacao`.
