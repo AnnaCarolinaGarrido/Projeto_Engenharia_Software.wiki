@@ -233,6 +233,6 @@ A chamada `atualizarCaches()` no `CatalogoService` aparece em todo fluxo de escr
 
 Controllers de busca (`BuscaController`) são distintos dos controllers de operação (`OcorrenciaController`, `CustodiaController`, `TitularidadeController`), um indicativo de separação de responsabilidades próxima ao padrão CQRS.
 
+![Diagrama 1 — Reportar Objeto Perdido](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/01-reportar-objeto-perdido.svg)
 
-![Match de Objetos](https://render.githubusercontent.com/render/svg?render=true&data=PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9ImF1dG8iIHZpZXdCb3g9IjAgMCAxNTUwIDIxNTAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PG1hcmtlciBpZD0iYSIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjciIGV4dGVuZD0iYXV0byIgcmVmWD0iMTAiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvIj48cG9seWdvbiBwb2ludHM9IjAgMCwxMCAzLjUsMCA3IiBmaWxsPSIjMzMzIi8+PC9tYXJrZXI+PHN0eWxlPi5sIHtzdHJva2U6I2NjYztzdHJva2UtZGFzaGFycmF5OjR9LmEge3N0cm9rZTojMzMzO2ZpbGw6bm9uZTttYXJrZXItZW5kOnVybCgjYSl9LnQge2ZvbnQtZmFtaWx5OkFyaWFsO2ZvbnQtc2l6ZToxMnB4O2ZvbnQtd2VpZ2h0OmJvbGQ7dGV4dC1hbmNob3I6bWlkZGxlfTwvc3R5bGU+PC9kZWZzPjwhLS0gQ29udGV1ZG8gc2ltcGxpZmljYWRvIC0tPjwvc3ZnPg==)
 
