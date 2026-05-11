@@ -203,14 +203,6 @@ Se aprovado, o fluxo entra no bloco `[Caso resultado positivo]`:
 
 ## Notas Gerais de Arquitetura
 
-**Máquina de estados do objeto**
-
-Os diagramas revelam implicitamente a seguinte progressão de estados de um `Objeto`:
-
-```
-(criado) → AGUARDANDO_ENTREGA → EM_CUSTODIA → RESERVADO → (retirado)
-```
-
 **Padrão de criação de entidades**
 
 Em todos os fluxos de cadastro, o sistema sempre cria `Objeto` antes de `Ocorrência` e os vincula em seguida com `setObject()`. Esse padrão consistente facilita rollback em caso de falha parcial.
