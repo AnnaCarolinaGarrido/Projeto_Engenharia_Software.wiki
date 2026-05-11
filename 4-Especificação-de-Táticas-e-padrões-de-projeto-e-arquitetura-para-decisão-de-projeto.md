@@ -54,7 +54,7 @@ A factory tem o método `criarNotificacao(NotificationType)` e é a responsável
 - **Monólito modular com fronteiras claras entre services**: se um dia o sistema precisar escalar, qualquer service pode ser separado em um componente próprio sem precisar reescrever o domínio.
 - **Repository como porta única para o banco**: trocar o banco ou adicionar cache fica restrito a um único lugar.
 
-### Privacidade (RNF08, RNF11, RNF12 — LGPD)
+### Privacidade 
 
 - **Máscara nas imagens**: o `OcorreciaService` aplica um filtro de contorno antes da publicação pública, mostrando apenas a silhueta do objeto.
 
