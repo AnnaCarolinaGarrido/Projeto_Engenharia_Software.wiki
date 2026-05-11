@@ -5,7 +5,7 @@ O FIND-ME atua no contexto de serviços de utilidade pública digital, conectand
 
  
 ## 2.2        Diagrama de Classes de Domínio. 
-<img width="1160" height="861" alt="UML Class Diagram - Frame 1" src="https://github.com/user-attachments/assets/a37d9a2d-70b0-414f-ae5e-0d0bdbc38f53" />
+<img width="1936" height="2065" alt="Novo  Projeto de Eng  Software - Diagrama de Classe de Dominio" src="https://github.com/user-attachments/assets/11e55ae8-d5e2-431e-81a3-543cf546d004" />
 
 
 | Classe | Descrição | Atributos | Observações |
