@@ -1,10 +1,10 @@
-# 📐 Find-Me — Diagramas de Sequência
+## 📐 Find-Me — Diagramas de Sequência
 
 > Documentação dos principais fluxos de interação do sistema Find-Me, mapeando a comunicação entre atores, controllers, services e repositórios para cada caso de uso central da plataforma.
 
 ---
 
-## Sumário
+### Sumário
 
 - [Visão Geral da Arquitetura](#visão-geral-da-arquitetura)
 - [Legenda de Componentes](#legenda-de-componentes)
@@ -15,7 +15,7 @@
 
 ---
 
-## Visão Geral da Arquitetura
+### Visão Geral da Arquitetura
 
 O sistema Find-Me segue uma arquitetura em camadas bem definida, com separação clara de responsabilidades entre **Interface**, **Controllers**, **Services** e **Repositories**. Os diagramas abaixo cobrem os quatro fluxos críticos da plataforma, que juntos formam o ciclo de vida completo de um objeto perdido:
 
@@ -27,7 +27,7 @@ Cada diagrama expõe não apenas a sequência de chamadas, mas também a criaç�
 
 ---
 
-## Legenda de Componentes
+### Legenda de Componentes
 
 | Cor | Tipo | Exemplos |
 |-----|------|---------|
@@ -47,19 +47,19 @@ Cada diagrama expõe não apenas a sequência de chamadas, mas também a criaç�
 
 ---
 
-## Diagrama 1 — Reportar Objeto Perdido
+### Diagrama 1 — Reportar Objeto Perdido
 
 ![Diagrama 1 — Reportar Objeto Perdido](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/01-reportar-objeto-perdido.svg)
 
-### Descrição
+#### Descrição
 
 Este fluxo é iniciado pelo **Dono** do objeto que acessa a plataforma para registrar a perda. É o ponto de entrada do ciclo de vida de uma ocorrência de perda e o gatilho do motor de auto-match.
 
-### Participantes
+#### Participantes
 
 `Dono` · `Interface Mobile` · `OcorrenciaController` · `OcorrenciaService` · `ObjetoRepository` · `OcorrenciaRepository` · `CatalogoService` · `MatchController` · `MatchService` · `BuscaController` · `CorrespondenciaRepo`
 
-### Fluxo Principal
+#### Fluxo Principal
 
 **1. Registro da perda**
 
@@ -81,7 +81,7 @@ O resultado retorna em cascata até a Interface. O bloco `alt` determina a tela 
 - **`[Encontrou Matches]`** → exibe grid de itens correspondentes
 - **`[Lista Vazia]`** → exibe a opção "Registrar alerta" para notificação futura
 
-### Destaques de Design
+#### Destaques de Design
 
 > **Auto-match síncrono ao cadastro:** a decisão de disparar o processo de correspondência imediatamente após o registro — sem ação do usuário — garante que o dono já veja candidatos na mesma sessão, reduzindo a fricção e aumentando a taxa de recuperação.
 
@@ -89,7 +89,7 @@ O resultado retorna em cascata até a Interface. O bloco `alt` determina a tela 
 
 ---
 
-## Diagrama 2 — Cadastrar Objeto Encontrado
+### Diagrama 2 — Cadastrar Objeto Encontrado
 
 ![Diagrama 2 — Cadastrar Objeto Encontrado](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/02-cadastrar-objeto-encontrado.svg)
 
@@ -97,11 +97,11 @@ O resultado retorna em cascata até a Interface. O bloco `alt` determina a tela 
 
 Fluxo executado pelo **Finder** (pessoa que encontrou o objeto) ao registrar um achado na plataforma. Além de persistir o objeto, o fluxo já direciona o item a um **Ponto de Guarda** disponível com base na localização em tempo real.
 
-### Participantes
+#### Participantes
 
 `Finder` · `Interface Mobile` · `OcorrenciaController` · `OcorrenciaService` · `ObjetoRepository` · `OcorrenciaRepository` · `CatalogoService` · `CustodiaController` · `PontoGuardaService`
 
-### Fluxo Principal
+#### Fluxo Principal
 
 **1. Cadastro do achado**
 
@@ -111,7 +111,7 @@ O Finder preenche as características do objeto encontrado. O `OcorrenciaControl
 
 Imediatamente após o registro, o sistema aciona `buscarPontoDeGuarda(localizacaoTempoReal[])` no `CustodiaController`, que delega ao `PontoGuardaService`. Este retorna o ponto disponível mais próximo baseado na localização atual do Finder. O status do objeto é então alterado para `AGUARDANDO_ENTREGA` via `CatalogoService → ObjetoRepository`, e a confirmação percorre a cadeia de volta até a Interface, que exibe uma mensagem de sucesso com as instruções de entrega.
 
-### Destaques de Design
+#### Destaques de Design
 
 > **Localização em tempo real como critério de roteamento:** o uso de `localizacaoTempoReal[]` como parâmetro de busca do ponto de guarda elimina a necessidade de o Finder escolher manualmente onde entregar o objeto, tornando o processo mais fluido e reduzindo erros de endereço.
 
@@ -119,19 +119,19 @@ Imediatamente após o registro, o sistema aciona `buscarPontoDeGuarda(localizaca
 
 ---
 
-## Diagrama 3 — Registrar Custódia
+### Diagrama 3 — Registrar Custódia
 
 ![Diagrama 3 — Registrar Custódia](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/03-registrar-custodia.svg)
 
-### Descrição
+#### Descrição
 
 Fluxo executado pelo operador do **Ponto de Achados e Perdidos** ao confirmar o recebimento físico do objeto. Representa a transferência de responsabilidade do Finder para a custódia formal do sistema.
 
-### Participantes
+#### Participantes
 
 `Achados e Perdidos` · `Interface Mobile` · `BuscaController` · `OcorrenciaController` · `CustodiaController` · `CatalogoService` · `ObjetoRepository` · `OcorrenciaService` · `OcorrenciaRepository`
 
-### Fluxo Principal
+#### Fluxo Principal
 
 **1. Busca e seleção do objeto**
 
@@ -147,7 +147,7 @@ O operador seleciona "Confirmar Entrega" e preenche o formulário com os detalhe
 
 Com os detalhes salvos, `registrarCustodia(pontoDeGuardaId, objetoId, ocorrenciaId)` é chamado no `CustodiaController`, que altera o status do objeto para `EM_CUSTODIA` via `CatalogoService → ObjetoRepository`. A confirmação retorna em cascata até a Interface.
 
-### Destaques de Design
+#### Destaques de Design
 
 > **Separação entre `setCustodiaDetalhes` e `registrarCustodia`:** o fluxo persiste os detalhes da custódia em dois passos — primeiro salva as informações textuais/documentais, depois executa o registro formal com alteração de status. Isso permite que uma falha na segunda etapa não comprometa os dados já registrados.
 
@@ -155,19 +155,19 @@ Com os detalhes salvos, `registrarCustodia(pontoDeGuardaId, objetoId, ocorrencia
 
 ---
 
-## Diagrama 4 — Comprovar Titularidade
+### Diagrama 4 — Comprovar Titularidade
 
 ![Diagrama 4 — Comprovar Titularidade](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/04-comprovar-titularidade.svg)
 
-### Descrição
+#### Descrição
 
 O fluxo mais complexo do sistema. O **Dono** busca o objeto no catálogo, identifica o item como seu e precisa comprovar a titularidade respondendo a um quiz gerado a partir dos **detalhes sensíveis** cadastrados pelo Finder — informações que apenas o verdadeiro dono conheceria.
 
-### Participantes
+#### Participantes
 
 `Dono` · `Interface Mobile` · `BuscaController` · `CatalogoService` · `ObjetoRepository` · `TitularidadeController` · `TitularidadeService` · `ComprovacaoPorQuiz` · `TokenService` · `TokenRepository`
 
-### Fluxo Principal
+#### Fluxo Principal
 
 **1. Busca e visualização do objeto**
 
@@ -193,7 +193,7 @@ Se aprovado, o fluxo entra no bloco `[Caso resultado positivo]`:
 - O status do objeto é alterado para `RESERVADO` via `CatalogoService → ObjetoRepository`
 - A Interface exibe a aprovação junto com a senha de retirada
 
-### Destaques de Design
+#### Destaques de Design
 
 > **`detalhesSensiveis` como campo separado dos detalhes públicos:** a arquitetura distingue explicitamente entre as informações visíveis a qualquer usuário e as informações usadas para comprovação. Isso garante que o quiz não possa ser "enganado" por dados que o próprio catálogo expõe.
 
@@ -201,7 +201,7 @@ Se aprovado, o fluxo entra no bloco `[Caso resultado positivo]`:
 
 ---
 
-## Notas Gerais de Arquitetura
+### Notas Gerais de Arquitetura
 
 **Padrão de criação de entidades**
 
