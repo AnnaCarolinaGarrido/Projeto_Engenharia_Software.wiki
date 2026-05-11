@@ -17,18 +17,6 @@ A camada de Services é o coração da arquitetura: cada service é uma classe r
 
 ## 4.3 Padrões de Projeto Adotados
 
-- **State**: aplicado à classe `Ocorrencia` para encapsular as transições do enum `StatusBusca` (ATIVA, RECUPERADO, ENCERRADA), evitando condicionais espalhadas no método `alterarStatus()`.
 - **Strategy**: aplicado ao `TitularidadeService` para representar as três formas de comprovação de titularidade: envio de detalhes, envio de foto e quiz. Assim, permitindo adicionar novos métodos de validação sem modificar o serviço principal.
 - **Observer**: implementado por meio de eventos internos da aplicação, materializa as três relações tracejadas "gera notificação" do diagrama. Os eventos `MatchEncontrado`, `TokenGerado` e `CustodiaRegistrada` são publicados pelos respectivos services e consumidos por listeners do `NotificacaoService`, mantendo desacoplamento entre origem e destino.
 - **Factory**: concentrado em uma `NotificacaoFactory`, encapsula a criação de objetos `Notificacao` específicos para cada `tipo de notificação (MATCH, CUSTODIA, GERACAO_TOKEN).`
-
-## 4.4 Reuso de Services entre Controllers
-
-A arquitetura privilegia explicitamente o reuso de services. Os principais pontos de compartilhamento são:
-
-- `TokenService`: utilizado por AuthController, TitularidadeController e CustodiaController.
-- `NotificacaoService`: utilizado por OcorrenciaController, TitularidadeController, CustodiaController e MatchController.
-- `OcorrenciaService`: utilizado por OcorrenciaController e BuscaController.
-- `MatchService`: utilizado por OcorrenciaController e BuscaController.
-
-Esse compartilhamento é viabilizado por injeção de dependência via construtor, mantendo os services testáveis e permitindo trocar implementações concretas sem impacto nos controllers.
