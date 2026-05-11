@@ -49,7 +49,7 @@ Cada diagrama expõe não apenas a sequência de chamadas, mas também a criaç�
 
 ## Diagrama 1 — Reportar Objeto Perdido
 
-<img alt="01-reportar-objeto-perdido" src="https://github.com/user-attachments/assets/6d855ac0-6fa3-43e2-a29d-3180cd4f67eb" />
+![Diagrama 1 — Reportar Objeto Perdido](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/01-reportar-objeto-perdido.svg)
 
 ### Descrição
 
@@ -93,7 +93,7 @@ O resultado retorna em cascata até a Interface. O bloco `alt` determina a tela 
 
 ## Diagrama 2 — Cadastrar Objeto Encontrado
 
-<img alt="02-cadastrar-objeto-encontrado" src="https://github.com/user-attachments/assets/89c1a091-2ff8-494f-b8f6-c722773b0987" />
+![Diagrama 2 — Cadastrar Objeto Encontrado](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/02-cadastrar-objeto-encontrado.svg)
 
 ### Descrição
 
@@ -125,7 +125,7 @@ Imediatamente após o registro, o sistema aciona `buscarPontoDeGuarda(localizaca
 
 ## Diagrama 3 — Registrar Custódia
 
-<img alt="03-registrar-custodia" src="https://github.com/user-attachments/assets/f3f9bde2-97cf-408b-8197-d7b82a936f1c" />
+![Diagrama 3 — Registrar Custódia](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/03-registrar-custodia.svg)
 
 ### Descrição
 
@@ -163,7 +163,7 @@ Com os detalhes salvos, `registrarCustodia(pontoDeGuardaId, objetoId, ocorrencia
 
 ## Diagrama 4 — Comprovar Titularidade
 
-<img alt="04-comprovar-titularidade" src="https://github.com/user-attachments/assets/5f74b697-6fdd-4909-8d79-367bab9ee217" />
+![Diagrama 4 — Comprovar Titularidade](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/04-comprovar-titularidade.svg)
 
 ### Descrição
 
@@ -233,6 +233,5 @@ A chamada `atualizarCaches()` no `CatalogoService` aparece em todo fluxo de escr
 
 Controllers de busca (`BuscaController`) são distintos dos controllers de operação (`OcorrenciaController`, `CustodiaController`, `TitularidadeController`), um indicativo de separação de responsabilidades próxima ao padrão CQRS.
 
-![Diagrama 1 — Reportar Objeto Perdido](https://raw.githubusercontent.com/AnnaCarolinaGarrido/Projeto_Engenharia_Software/refs/heads/main/assets/01-reportar-objeto-perdido.svg)
 
 
