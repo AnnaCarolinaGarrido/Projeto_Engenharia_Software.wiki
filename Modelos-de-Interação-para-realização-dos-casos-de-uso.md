@@ -87,8 +87,6 @@ O resultado retorna em cascata até a Interface. O bloco `alt` determina a tela 
 
 > **Dois loops aninhados controlados:** a separação entre o loop de atributos e o loop de objetos cadastrados permite que o algoritmo de similaridade seja granular por característica, viabilizando scores ponderados no futuro.
 
-> **`CorrespondenciaRepo` dedicado:** a persistência dos matches em repositório próprio (separado de `OcorrenciaRepository`) é uma escolha arquitetural que isola o modelo de correspondência e facilita a evolução independente do algoritmo de match.
-
 ---
 
 ## Diagrama 2 — Cadastrar Objeto Encontrado
@@ -116,8 +114,6 @@ Imediatamente após o registro, o sistema aciona `buscarPontoDeGuarda(localizaca
 ### Destaques de Design
 
 > **Localização em tempo real como critério de roteamento:** o uso de `localizacaoTempoReal[]` como parâmetro de busca do ponto de guarda elimina a necessidade de o Finder escolher manualmente onde entregar o objeto, tornando o processo mais fluido e reduzindo erros de endereço.
-
-> **Status `AGUARDANDO_ENTREGA` como estado intermediário explícito:** a máquina de estados do objeto tem um estado dedicado para o período entre o cadastro do achado e a entrega física ao ponto de guarda, o que permite rastreamento preciso e notificações relevantes para o Dono.
 
 > **Simetria com o fluxo de perda:** a estrutura de criar `Objeto + Ocorrência` e atualizar caches é idêntica ao fluxo de reportar perda, evidenciando um padrão unificado de cadastro independente do tipo — uma decisão que facilita manutenção e extensibilidade.
 
@@ -156,8 +152,6 @@ Com os detalhes salvos, `registrarCustodia(pontoDeGuardaId, objetoId, ocorrencia
 > **Separação entre `setCustodiaDetalhes` e `registrarCustodia`:** o fluxo persiste os detalhes da custódia em dois passos — primeiro salva as informações textuais/documentais, depois executa o registro formal com alteração de status. Isso permite que uma falha na segunda etapa não comprometa os dados já registrados.
 
 > **`OcorrenciaService` como orquestrador de custódia:** a decisão de passar a lógica de detalhes pelo `OcorrenciaService` (e não diretamente pelo `CustodiaController`) reforça que a custódia é parte da ocorrência, mantendo coesão do domínio.
-
-> **Estado `EM_CUSTODIA` explícito na máquina de estados:** junto com `AGUARDANDO_ENTREGA`, o estado `EM_CUSTODIA` compõe uma trilha de rastreabilidade clara do ciclo físico do objeto, fundamental para auditorias e disputas de titularidade.
 
 ---
 
@@ -203,11 +197,7 @@ Se aprovado, o fluxo entra no bloco `[Caso resultado positivo]`:
 
 > **`detalhesSensiveis` como campo separado dos detalhes públicos:** a arquitetura distingue explicitamente entre as informações visíveis a qualquer usuário e as informações usadas para comprovação. Isso garante que o quiz não possa ser "enganado" por dados que o próprio catálogo expõe.
 
-> **`ComprovacaoPorQuiz` como módulo isolado:** a comprovação por quiz é encapsulada em seu próprio componente, desacoplado do `TitularidadeService`. Isso deixa aberta a extensão para outros métodos de comprovação (ex: `ComprovacaoPorFoto`, `ComprovacaoPorNFe`) sem modificar o fluxo principal.
-
-> **Token como mecanismo de retirada:** o token/senha gerado após a aprovação funciona como um "voucher físico" para a retirada no ponto de guarda. Isso desacopla a comprovação digital da entrega física, permitindo que ocorram em momentos diferentes.
-
-> **Status `RESERVADO` antes de `EM_CUSTODIA`:** o objeto aprovado entra em estado `RESERVADO`, sinalizando que já tem um dono confirmado mas ainda aguarda a retirada — uma distinção importante para a operação dos pontos de guarda.
+> **`ComprovacaoPorQuiz` como módulo isolado:** a comprovação por quiz é encapsulada em seu próprio componente, desacoplado do `TitularidadeService`. Isso deixa aberta a extensão para outros métodos de comprovação (ex: `ComprovacaoPorFoto`) sem modificar o fluxo principal.
 
 ---
 
