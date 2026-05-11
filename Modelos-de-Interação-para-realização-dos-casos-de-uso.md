@@ -234,6 +234,10 @@ A chamada `atualizarCaches()` no `CatalogoService` aparece em todo fluxo de escr
 Controllers de busca (`BuscaController`) são distintos dos controllers de operação (`OcorrenciaController`, `CustodiaController`, `TitularidadeController`), um indicativo de separação de responsabilidades próxima ao padrão CQRS.
 
 
+
+
+
+
 <svg width="100%" height="auto" viewBox="0 0 1550 2150" xmlns="http://www.w3.org/2000/svg">
     <defs>
         <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
