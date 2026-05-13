@@ -1,7 +1,7 @@
 
 # 🏗️ Diagrama de Componentes
 
-<img width="1165" height="500" alt="Diagrama de Classe de Projeto" src="https://github.com/user-attachments/assets/0eb2dcf5-b445-4326-a898-9a0aa591c386" />
+<img width="1165" height="650" alt="Diagrama de Classe de Projeto" src="https://github.com/user-attachments/assets/0eb2dcf5-b445-4326-a898-9a0aa591c386" />
 
 Esta documentação detalha a estrutura de componentes e a lógica de fluxos do sistema **Find-Me**, desenvolvido para a gestão de achados e perdidos no campus Mackenzie.
 
