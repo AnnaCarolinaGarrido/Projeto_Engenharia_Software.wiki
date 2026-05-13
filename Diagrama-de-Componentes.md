@@ -17,23 +17,23 @@ O sistema utiliza uma arquitetura baseada em camadas para garantir a separação
 
 ## 2. Componentes e Responsabilidades
 
-### 👤 User & Auth (Gestão de Identidade)
+### User & Auth (Gestão de Identidade)
 Este é o componente base de toda a aplicação. Ele não apenas cuida do login, mas provê o contexto necessário para que o sistema funcione com segurança.
 - **AuthService:** Gerencia o fluxo de autenticação e geração de tokens.
 - **UserRepository:** A "Fonte da Verdade". Armazena perfis (Aluno, Professor, Funcionário) e permissões.
 - **Papel Central:** Todos os outros serviços dependem do `UserRepository` para validar quem está realizando uma ação. Sem um usuário válido e autenticado, nenhuma ocorrência pode ser criada ou reivindicada.
 
-### 📅 Events (Catálogo e Ocorrências)
+### Events (Catálogo e Ocorrências)
 Agrupa as funcionalidades de registro e visualização de itens perdidos e achados.
 - **Classes Integradas:** `OcorrenciaController`, `BuscaController`, `CatalogoService`.
 - **Lógica:** Gerencia o ciclo de vida de um item, desde o reporte inicial até a listagem para busca.
 
-### 🛡️ Ownership (Titularidade e Inteligência)
+### Ownership (Titularidade e Inteligência)
 Focado no processo de "Match" e comprovação de posse através de dados sensíveis.
 - **Match Engine:** Calcula a similaridade entre itens reportados para sugerir possíveis conexões.
 - **Quiz de Comprovação:** Gera questionários dinâmicos baseados em detalhes que apenas o proprietário legítimo saberia, garantindo a segurança na devolução.
 
-### 📍 Locate (Custódia e Localização)
+### Locate (Custódia e Localização)
 Gerencia a localização física e a guarda dos objetos no campus.
 - **Custódia:** Controla o status de armazenamento e os pontos de entrega oficiais (Secretarias/DA).
 
