@@ -58,6 +58,3 @@ Uma decisão crítica de design no Find-Me é a conexão de **todos os serviços
 | **Comprovar Dono** | Ownership | TitularidadeService | `gerarComprovacaoQuiz()` |
 | **Verificar Match** | Ownership | MatchService | `calcularSimilaridade()` |
 | **Registrar Guarda** | Locate | CustodiaController | `registrarCustodia()` |
-
----
-*Documentação técnica v1.0 - Projeto Find-Me - Mackenzie (2026).*
