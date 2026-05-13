@@ -1,6 +1,5 @@
 Espeficiçao dos Modelos UML de Projeto:
-1)  [Modelos de Interação para realização dos casos de uso](Modelos de Interação para realização dos casos de uso
-)
+1)  [Modelos de Interação para realização dos casos de uso](Modelos de Interação para realização dos casos de uso)
 
 2)  Diagrama de Classes de Projeto: 
 3)  Diagrama de Componentes com as interfaces explícitas: 
