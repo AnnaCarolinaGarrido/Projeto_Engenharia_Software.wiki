@@ -1,16 +1,16 @@
 
 # 🏗️ Diagrama de Componentes
 
-<img width="1165" height="650" alt="Diagrama de Classe de Projeto" src="https://github.com/user-attachments/assets/0eb2dcf5-b445-4326-a898-9a0aa591c386" />
+<img width="1165" height="700" alt="Diagrama de Classe de Projeto" src="https://github.com/user-attachments/assets/0eb2dcf5-b445-4326-a898-9a0aa591c386" />
 
 Esta documentação detalha a estrutura de componentes e a lógica de fluxos do sistema **Find-Me**, desenvolvido para a gestão de achados e perdidos no campus Mackenzie.
 
 ## 1. Visão Geral das Camadas
-O sistema utiliza uma arquitetura baseada em camadas para garantir a separação de preocupações e facilitar a manutenção[cite: 1]:
+O sistema utiliza uma arquitetura baseada em camadas para garantir a separação de preocupações e facilitar a manutenção:
 
 - **Interface Mobile:** Camada de apresentação que interage diretamente com o usuário.
-- **Camada de Controladores (Controllers):** Recebe as requisições da interface e orquestra a execução das regras de negócio[cite: 1].
-- **Camada de Serviços (Services):** Contém a lógica de domínio, como o motor de busca e validação de titularidade[cite: 1].
+- **Camada de Controladores (Controllers):** Recebe as requisições da interface e orquestra a execução das regras de negócio.
+- **Camada de Serviços (Services):** Contém a lógica de domínio, como o motor de busca e validação de titularidade.
 - **Camada de Repository:** Responsável pela persistência e recuperação de dados.
 
 ---
@@ -21,21 +21,21 @@ O sistema utiliza uma arquitetura baseada em camadas para garantir a separação
 Este é o componente base de toda a aplicação. Ele não apenas cuida do login, mas provê o contexto necessário para que o sistema funcione com segurança.
 - **AuthService:** Gerencia o fluxo de autenticação e geração de tokens[cite: 1].
 - **UserRepository:** A "Fonte da Verdade". Armazena perfis (Aluno, Professor, Funcionário) e permissões[cite: 1].
-- **Papel Central:** Todos os outros serviços dependem do `UserRepository` para validar quem está realizando uma ação. Sem um usuário válido e autenticado, nenhuma ocorrência pode ser criada ou reivindicada[cite: 1].
+- **Papel Central:** Todos os outros serviços dependem do `UserRepository` para validar quem está realizando uma ação. Sem um usuário válido e autenticado, nenhuma ocorrência pode ser criada ou reivindicada.
 
 ### 📅 Events (Catálogo e Ocorrências)
 Agrupa as funcionalidades de registro e visualização de itens perdidos e achados.
 - **Classes Integradas:** `OcorrenciaController`, `BuscaController`, `CatalogoService`.
-- **Lógica:** Gerencia o ciclo de vida de um item, desde o reporte inicial até a listagem para busca[cite: 1].
+- **Lógica:** Gerencia o ciclo de vida de um item, desde o reporte inicial até a listagem para busca.
 
 ### 🛡️ Ownership (Titularidade e Inteligência)
 Focado no processo de "Match" e comprovação de posse através de dados sensíveis.
-- **Match Engine:** Calcula a similaridade entre itens reportados para sugerir possíveis conexões[cite: 1].
-- **Quiz de Comprovação:** Gera questionários dinâmicos baseados em detalhes que apenas o proprietário legítimo saberia, garantindo a segurança na devolução[cite: 1].
+- **Match Engine:** Calcula a similaridade entre itens reportados para sugerir possíveis conexões.
+- **Quiz de Comprovação:** Gera questionários dinâmicos baseados em detalhes que apenas o proprietário legítimo saberia, garantindo a segurança na devolução.
 
 ### 📍 Locate (Custódia e Localização)
-Gerencia a localização física e a guarda dos objetos no campus[cite: 1].
-- **Custódia:** Controla o status de armazenamento e os pontos de entrega oficiais (Secretarias/DA)[cite: 1].
+Gerencia a localização física e a guarda dos objetos no campus.
+- **Custódia:** Controla o status de armazenamento e os pontos de entrega oficiais (Secretarias/DA).
 
 ---
 
