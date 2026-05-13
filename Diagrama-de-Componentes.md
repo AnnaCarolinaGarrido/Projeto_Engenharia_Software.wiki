@@ -8,28 +8,28 @@ Esta documentação detalha a estrutura de componentes e a lógica de fluxos do 
 ## 1. Visão Geral das Camadas
 O sistema utiliza uma arquitetura baseada em camadas para garantir a separação de preocupações e facilitar a manutenção[cite: 1]:
 
-- **Interface Mobile:** Camada de apresentação que interage diretamente com o usuário[cite: 1].
+- **Interface Mobile:** Camada de apresentação que interage diretamente com o usuário.
 - **Camada de Controladores (Controllers):** Recebe as requisições da interface e orquestra a execução das regras de negócio[cite: 1].
 - **Camada de Serviços (Services):** Contém a lógica de domínio, como o motor de busca e validação de titularidade[cite: 1].
-- **Camada de Repository:** Responsável pela persistência e recuperação de dados[cite: 1].
+- **Camada de Repository:** Responsável pela persistência e recuperação de dados.
 
 ---
 
 ## 2. Componentes e Responsabilidades
 
 ### 👤 User & Auth (Gestão de Identidade)
-Este é o componente base de toda a aplicação. Ele não apenas cuida do login, mas provê o contexto necessário para que o sistema funcione com segurança[cite: 1].
+Este é o componente base de toda a aplicação. Ele não apenas cuida do login, mas provê o contexto necessário para que o sistema funcione com segurança.
 - **AuthService:** Gerencia o fluxo de autenticação e geração de tokens[cite: 1].
 - **UserRepository:** A "Fonte da Verdade". Armazena perfis (Aluno, Professor, Funcionário) e permissões[cite: 1].
 - **Papel Central:** Todos os outros serviços dependem do `UserRepository` para validar quem está realizando uma ação. Sem um usuário válido e autenticado, nenhuma ocorrência pode ser criada ou reivindicada[cite: 1].
 
 ### 📅 Events (Catálogo e Ocorrências)
-Agrupa as funcionalidades de registro e visualização de itens perdidos e achados[cite: 1].
-- **Classes Integradas:** `OcorrenciaController`, `BuscaController`, `CatalogoService`[cite: 1].
+Agrupa as funcionalidades de registro e visualização de itens perdidos e achados.
+- **Classes Integradas:** `OcorrenciaController`, `BuscaController`, `CatalogoService`.
 - **Lógica:** Gerencia o ciclo de vida de um item, desde o reporte inicial até a listagem para busca[cite: 1].
 
 ### 🛡️ Ownership (Titularidade e Inteligência)
-Focado no processo de "Match" e comprovação de posse através de dados sensíveis[cite: 1].
+Focado no processo de "Match" e comprovação de posse através de dados sensíveis.
 - **Match Engine:** Calcula a similaridade entre itens reportados para sugerir possíveis conexões[cite: 1].
 - **Quiz de Comprovação:** Gera questionários dinâmicos baseados em detalhes que apenas o proprietário legítimo saberia, garantindo a segurança na devolução[cite: 1].
 
@@ -45,7 +45,7 @@ Uma decisão crítica de design no Find-Me é a conexão de **todos os serviços
 *   **Segurança e Permissões:** O sistema valida em tempo real se o usuário tem o perfil adequado (ex: apenas a Secretaria pode alterar o status de custódia de um item)[cite: 1].
 *   **Rastreabilidade Total:** Toda ação (cadastrar item, responder quiz, mover para custódia) fica vinculada a um ID de usuário, impedindo fraudes no processo de recuperação[cite: 1].
 *   **Notificações Inteligentes:** O `NotificationService` utiliza os dados de contato (e-mail/push) centralizados no repositório de usuários para alertar os envolvidos sobre novos matches[cite: 1].
-*   **Auditoria:** Permite que o Mackenzie saiba exatamente quem entregou e quem retirou cada objeto[cite: 1].
+*   **Auditoria:** Permite que o Mackenzie saiba exatamente quem entregou e quem retirou cada objeto.
 
 ---
 
