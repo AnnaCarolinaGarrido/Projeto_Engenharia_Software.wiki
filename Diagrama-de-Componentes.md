@@ -19,8 +19,8 @@ O sistema utiliza uma arquitetura baseada em camadas para garantir a separação
 
 ### 👤 User & Auth (Gestão de Identidade)
 Este é o componente base de toda a aplicação. Ele não apenas cuida do login, mas provê o contexto necessário para que o sistema funcione com segurança.
-- **AuthService:** Gerencia o fluxo de autenticação e geração de tokens[cite: 1].
-- **UserRepository:** A "Fonte da Verdade". Armazena perfis (Aluno, Professor, Funcionário) e permissões[cite: 1].
+- **AuthService:** Gerencia o fluxo de autenticação e geração de tokens.
+- **UserRepository:** A "Fonte da Verdade". Armazena perfis (Aluno, Professor, Funcionário) e permissões.
 - **Papel Central:** Todos os outros serviços dependem do `UserRepository` para validar quem está realizando uma ação. Sem um usuário válido e autenticado, nenhuma ocorrência pode ser criada ou reivindicada.
 
 ### 📅 Events (Catálogo e Ocorrências)
@@ -40,11 +40,11 @@ Gerencia a localização física e a guarda dos objetos no campus.
 ---
 
 ## 3. Por que todos os Services dependem do UserRepository?
-Uma decisão crítica de design no Find-Me é a conexão de **todos os serviços** ao `UserRepository`. Isso foi implementado para garantir[cite: 1]:
+Uma decisão crítica de design no Find-Me é a conexão de **todos os serviços** ao `UserRepository`. Isso foi implementado para garantir:
 
-*   **Segurança e Permissões:** O sistema valida em tempo real se o usuário tem o perfil adequado (ex: apenas a Secretaria pode alterar o status de custódia de um item)[cite: 1].
-*   **Rastreabilidade Total:** Toda ação (cadastrar item, responder quiz, mover para custódia) fica vinculada a um ID de usuário, impedindo fraudes no processo de recuperação[cite: 1].
-*   **Notificações Inteligentes:** O `NotificationService` utiliza os dados de contato (e-mail/push) centralizados no repositório de usuários para alertar os envolvidos sobre novos matches[cite: 1].
+*   **Segurança e Permissões:** O sistema valida em tempo real se o usuário tem o perfil adequado (ex: apenas a Secretaria pode alterar o status de custódia de um item).
+*   **Rastreabilidade Total:** Toda ação (cadastrar item, responder quiz, mover para custódia) fica vinculada a um ID de usuário, impedindo fraudes no processo de recuperação.
+*   **Notificações Inteligentes:** O `NotificationService` utiliza os dados de contato (e-mail/push) centralizados no repositório de usuários para alertar os envolvidos sobre novos matches.
 *   **Auditoria:** Permite que o Mackenzie saiba exatamente quem entregou e quem retirou cada objeto.
 
 ---
