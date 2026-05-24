@@ -92,6 +92,16 @@
 > ⚠️ **Observação**  
 > O caso de uso *"Completar quiz"* foi modelado como uma extensão e não possui uma história de usuário independente, pois não representa valor isolado ao usuário, sendo apenas uma variação do processo de comprovação de titularidade.
 
+ 
+## UC: Cadastrar Objeto Perdido
+ 
+| Campo | Descrição |
+|---|---|
+| **Ator** | Dono (usuário que perdeu o objeto) |
+| **Pré-condições** | Dono autenticado na plataforma; serviço de cadastro disponível |
+| **Fluxo básico** | 1. [Ator] Dono acessa a funcionalidade "Cadastrar Objeto Perdido"<br>2. [Sistema] Exibe formulário de cadastro<br>3. [Ator] Dono preenche os dados do objeto: tipo, descrição, cor, local provável da perda, data e anexa uma foto, e clica no botão "Cadastrar"<br>4. [Sistema] Verifica preenchimento de todas as informações obrigatórias e valida formatação dos campos preenchidos<br>5. [Sistema] Registra o objeto no banco de dados com status "PERDIDO_CADASTRADO"<br>6. [Sistema] Executa verificação automática de correspondência com objetos cadastrados como encontrados<br>7. [Sistema] Identifica correspondência entre o objeto perdido e um objeto encontrado<br>8. [Sistema] Notifica o Dono informando que o item foi encontrado e está no Achados e Perdidos<br>9. [Sistema] Exibe detalhes da localização do objeto encontrado |
+| **Fluxo alternativo 1 (FA1)** — Sem correspondência no momento do cadastro | 7. [Sistema] Não encontra objeto compatível na base de objetos encontrados<br>8. [Sistema] Exibe mensagem informando que o objeto foi cadastrado e o Dono será notificado quando houver correspondência<br>9. [Sistema] Mantém monitoramento ativo: quando um objeto encontrado compatível for cadastrado (via UC2 - Cadastrar Objeto Encontrado), o Dono será notificado automaticamente |
+| **Pós-condições** | O objeto é registrado no sistema com status "PERDIDO_CADASTRADO"<br>O Dono é notificado imediatamente, caso haja correspondência<br>O sistema monitora futuras correspondências, caso não haja match imediato |
 ## 3.3 Diagrama de Estados do **Objeto Perdido**
 
 ![Diagrama_Estados](https://github.com/user-attachments/assets/8fd1fb2f-92f9-4942-bb73-fed7098facc4)
