@@ -1,4 +1,4 @@
-## 📐 Find-Me — Diagramas de Sequência
+## 📐 Find-Me, Diagramas de Sequência
 
 > Documentação dos principais fluxos de interação do sistema Find-Me, mapeando a comunicação entre atores, controllers, services e repositórios para cada caso de uso central da plataforma.
 
