@@ -1,33 +1,42 @@
 <img width="1560" height="400" alt="diagrama_pacotes" src="https://github.com/user-attachments/assets/73d12d28-b4e8-4b12-b489-4ec0a9b21c05" />
 ---
+## 🛠️ Explicação Detalhada das Relações
 
-## 2. Justificativa das Relações e Dependências
+### 1. O Bloco de Entrada e Auditoria (`Dono`, `Finder` e `Ocorrencias`)
 
-### 2.1. Subsistema de Entrada e Logs (`Dono`, `Finder` e `Ocorrencias`)
-* **`Dono` e `Finder` «use» `Ocorrencias`**: 
-  Quando um usuário registra a perda de um objeto (Interface T2) ou reporta um item encontrado, o sistema instancia ativamente um registro no histórico. Como as classes de interface e controle destes atores precisam instanciar e conhecer as propriedades de uma ocorrência, existe uma relação de dependência direta direcionada a `Ocorrencias`.
-* **`Finder` «use» `Catalogo de Achados`**:
-  O localizador interage com o catálogo para alimentar a listagem visual e mapear a entrada de novos itens no sistema de achados.
+* **`Dono` e `Finder` ── «use» ──> `Ocorrencias`**
+  * **O que significa:** Quando um estudante usa a tela do sistema para registrar que perdeu uma garrafa Stanley (Interface T2) ou que achou um objeto pelo campus Mackenzie, o sistema precisa criar e salvar esse histórico imediatamente. 
+  * **Por que a seta é assim:** Os pacotes que controlam as telas do Dono e do Finder precisam conhecer a estrutura de uma "Ocorrência" para conseguir criá-la e preenchê-la com os dados do formulário.
 
-### 2.2. O Motor de Inteligência (`Matches`)
-* **`Matches` «use» `Ocorrencias`**:
-  **Defesa Arquitetural:** Embora o fluxo de execução do sistema dê o "gatilho" para o algoritmo de busca a partir do salvamento de uma ocorrência de perda, a dependência em nível de compilação é inversa. O pacote `Matches` precisa obrigatoriamente conhecer a estrutura do formulário de perda (atributos como tipo, cor, marca e características únicas) para varrer as propriedades e realizar as comparações. Portanto, o pacote `Matches` depende de `Ocorrencias`.
-* **`Matches` «import» `Catalogo de Achados`**:
-  **Justificativa de Performance/Código:** O motor de matching executa varreduras exaustivas e frequentes nas coleções de itens cadastrados no catálogo para apresentar as correspondências (Interface T3 e T4). A relação de `«import»` foi adotada para trazer o espaço de nomes (*namespace*) do catálogo para dentro do escopo do `Matches`, simplificando a escrita do código e otimizando o acesso direto aos elementos sem a necessidade de chamadas totalmente qualificadas a cada ciclo do algoritmo.
-* **`Matches` «use» `Titularidade`**:
-  Assim que a interface de resultados de correspondências (Interface T4) disponibiliza a opção "O item é meu", a confirmação do usuário invoca o microsserviço ou rotina responsável por iniciar o processo de auditoria e validação de posse legítima.
-
-### 2.3. O Fluxo de Baixa e Core Business (`Titularidade`, `Custódia` e `Achados e Perdidos`)
-* **`Titularidade` «use» `Custódia`**:
-  Uma vez que os critérios de segurança e validação do pacote `Titularidade` dão o veredito positivo de propriedade, o fluxo de controle aciona o pacote `Custódia` para autorizar a abertura do compartimento físico/armário de segurança e liberar o objeto para o dono.
-* **`Custódia` «access» `Achados e Perdidos`**:
-  O controle físico de armazenamento realiza uma importação privada (`«access»`) do núcleo do sistema (`Achados e Perdidos`) para atrelar a numeração da gaveta ou chave de custódia ao identificador global exclusivo (ID) do item registrado.
-* **`Achados e Perdidos` «use» `Catalogo de Achados`**:
-  Como o núcleo do sistema centraliza o estado bruto e persistido dos objetos, ele repassa informações de transição de status (ex: de "armazenado" para "retirado") para que o `Catalogo de Achados` reflita em tempo real o inventário atualizado na vitrine pública para os usuários.
+* **`Finder` ── «use» ──> `Catalogo de Achados`**
+  * **O que significa:** Quem encontra um objeto interage diretamente com a vitrine pública do sistema para cadastrar o item novo ali dentro, deixando-o visível para buscas.
 
 ---
 
-## 3. Padrões de Grafia Adotados
-Para total conformidade com a especificação da Infraestrutura UML, o diagrama adota estritamente:
-1. **Estereótipos no Singular:** Uso exclusivo de `«use»` em substituição ao termo arcaico ou incorreto *«uses»*.
-2. **Grafia Padrão:** Uso de `«access»` em concordância com a sintaxe internacional das ferramentas de modelagem CASE, eliminando erros comuns de digitação de escopo.
+### 2. O Motor de Cruzamento (`Matches`)
+
+O pacote `Matches` é o cérebro processual do Find-Me. É ele quem faz a mágica acontecer na tela T3 ("Buscando correspondências").
+
+* **`Matches` ── «use» ──> `Ocorrencias`**
+  * **Por que a seta aponta para Ocorrências?** Embora seja o salvamento do formulário de perda que "chama" a tela de busca, no nível de código a dependência é inversa. O algoritmo de Matching precisa olhar para a ocorrência criada, ler seus atributos (Cor: Amarela, Marca: Stanley) e usar esses dados como critério de busca. Se a estrutura da ocorrência mudar, o algoritmo de busca quebra. Portanto, `Matches` depende de `Ocorrencias`.
+
+* **`Matches` ── «import» ──> `Catalogo de Achados`**
+  * **Por que usamos `«import»` aqui?** O motor de matching precisa varrer exaustivamente e a todo momento os itens do catálogo para tentar encontrar semelhanças. Para o código ficar mais limpo e rápido, o `Matches` "importa" o espaço de nomes do catálogo. Isso permite que o algoritmo acesse as classes do catálogo diretamente pelo nome, sem precisar fazer chamadas longas e repetitivas.
+
+* **`Matches` ── «use» ──> `Titularidade`**
+  * **O que significa:** Na tela T4 (Resultado do Matching), quando o usuário bate o olho em uma garrafa amarela e clica no botão "O item é meu", o pacote de buscas invoca o fluxo de segurança do pacote de `Titularidade` para iniciar a comprovação de que o objeto realmente pertence a ele.
+
+---
+
+### 3. O Fluxo de Devolução e Core (`Titularidade`, `Custódia` e `Achados e Perdidos`)
+
+* **`Titularidade` ── «use» ──> `Custódia`**
+  * **O que significa:** Depois que o sistema ou o operador valida que a foto/descrição do dono bate com o item, o processo de `Titularidade` dá o veredito positivo e "da o gatilho" no pacote de `Custódia` para autorizar a liberação do objeto.
+
+* **`Custódia` ── «access» ──> `Achados e Perdidos`**
+  * **O que significa:** O pacote de `Custódia` cuida do controle físico (em qual armário ou gaveta do campus o item está guardado). Ele faz um acesso privado (`«access»`) ao core do sistema (`Achados e Perdidos`) para vincular o espaço físico da gaveta ao registro único do item no banco de dados, sem expor essa relação para fora.
+
+* **`Achados e Perdidos` ── «use» ──> `Catalogo de Achados`**
+  * **O que significa:** O pacote `Achados e Perdidos` é o coração do estoque permanente. Quando um item muda de status (por exemplo, quando sai da custódia e é entregue), ele avisa o `Catalogo de Achados` para que aquela garrafa suma da vitrine pública de buscas de forma automática.
+
+---
