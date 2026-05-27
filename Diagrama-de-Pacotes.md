@@ -1,4 +1,4 @@
-<img width="1560" height="719" alt="diagrama_pacotes" src="https://github.com/user-attachments/assets/73d12d28-b4e8-4b12-b489-4ec0a9b21c05" />
+<img width="1560" height="400" alt="diagrama_pacotes" src="https://github.com/user-attachments/assets/73d12d28-b4e8-4b12-b489-4ec0a9b21c05" />
 ---
 
 ## 2. Justificativa das Relações e Dependências
