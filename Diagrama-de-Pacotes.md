@@ -1,5 +1,6 @@
 <img width="1560" height="400" alt="diagrama_pacotes" src="https://github.com/user-attachments/assets/73d12d28-b4e8-4b12-b489-4ec0a9b21c05" />
----
+
+
 ## 🛠️ Explicação Detalhada das Relações
 
 ### 1. O Bloco de Entrada e Auditoria (`Dono`, `Finder` e `Ocorrencias`)
